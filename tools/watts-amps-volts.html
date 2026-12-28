@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Watts, Amps & Volts Circuit Load Calculator (2027) | WattWise Hub</title>
+  <meta name="description" content="Convert watts to amps on 120V or 240V circuits and check the 80% continuous safety limit for 15A, 20A, 30A, and 50A home breakers.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://wattwisehub.com/tools/watts-amps-volts.html">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WattWise Hub">
+  <meta property="og:title" content="Watts, Amps & Volts Circuit Load Calculator (2027) | WattWise Hub">
+  <meta property="og:description" content="Convert watts to amps on 120V or 240V circuits and check the 80% continuous safety limit for 15A, 20A, 30A, and 50A home breakers.">
+  <meta property="og:url" content="https://wattwisehub.com/tools/watts-amps-volts.html">
+  <meta property="og:image" content="https://wattwisehub.com/assets/img/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Watts, Amps & Volts Circuit Load Calculator (2027) | WattWise Hub">
+  <meta name="twitter:description" content="Convert watts to amps on 120V or 240V circuits and check the 80% continuous safety limit for 15A, 20A, 30A, and 50A home breakers.">
+  <meta name="twitter:image" content="https://wattwisehub.com/assets/img/og-cover.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/wattwise-v1.css?v=1">
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V2Y52YBK43"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-V2Y52YBK43');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Watts, Amps & Volts Circuit Load Calculator",
+      "url": "https://wattwisehub.com/tools/watts-amps-volts.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Convert watts to amps on 120V or 240V circuits and check the 80% continuous safety limit for 15A, 20A, 30A, and 50A home breakers."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many watts can a 15-amp 120V circuit handle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peak is 1,800W (15A x 120V), and the safe continuous limit for 3+ hours is 1,440W (12A)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does a 48A EV charger need a 60A breaker?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because of the 80% continuous rule: 60A x 0.80 = 48A. Putting a 48A charger on a 50A breaker violates code and overheats the wire."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I run a space heater and a gaming PC on the same 15A breaker?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually no. A 1,500W heater (12.5A) plus a 500W PC (4.2A) totals 16.7A, which will trip a 15A breaker."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://wattwisehub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculators",
+          "item": "https://wattwisehub.com/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Watts, Amps & Volts Circuit Load Calculator",
+          "item": "https://wattwisehub.com/tools/watts-amps-volts.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="/" class="brand" aria-label="WattWise Hub Home">
+      <span class="brand-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></span>
+      <span>WattWise Hub</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+    <ul class="nav-links">
+        <li><a href="/tools/" class="active">Calculators</a></li>
+        <li><a href="/guides/">2027 Guides</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+  <section class="hero" style="padding-bottom:24px;">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span><a href="/tools/">Calculators</a><span>/</span><span>Watts, Amps & Volts Circuit Load Calculator</span>
+      </nav>
+      <span class="eyebrow">Home Bill & HVAC</span>
+      <h1>Watts, Amps & Volts Circuit Load Calculator</h1>
+      <p class="lead">Convert Watts to Amps and check if your devices safely fit on a 15A, 20A, 30A, or 50A breaker.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="calc-layout" data-calc="watts-amps-volts">
+        <div class="calc-panel">
+          <span class="preset-label">Quick 1-Click Presets</span><div class="preset-row"><button type="button" class="preset-btn" data-preset='{"wIn": 1500, "vIn": 120, "breaker": 15}'>1500W Space Heater (120V / 15A)</button><button type="button" class="preset-btn" data-preset='{"wIn": 2400, "vIn": 120, "breaker": 20}'>Kitchen Microwave + Toaster (2400W / 20A)</button><button type="button" class="preset-btn" data-preset='{"wIn": 7680, "vIn": 240, "breaker": 40}'>Level 2 EV Charger (7680W / 240V / 40A)</button><button type="button" class="preset-btn" data-preset='{"wIn": 11520, "vIn": 240, "breaker": 60}'>Level 2 EV Charger (11520W / 240V / 60A)</button></div>
+          <div class="field-grid">
+            
+          <div class="field"><label for="wIn">Total Load (Watts)</label><input id="wIn" type="number" value="1500" min="0" step="50"></div>
+          <div class="field"><label for="vIn">Circuit Voltage (Volts)</label><select id="vIn"><option value="120" selected>120V (Standard US/CA Wall Outlet)</option><option value="240">240V (Dryer / EV Charger / Stove)</option><option value="230">230V (UK / EU Standard)</option></select></div>
+          <div class="field full"><label for="breaker">Circuit Breaker Size (Amps)</label><select id="breaker"><option value="15" selected>15 Amp Breaker</option><option value="20">20 Amp Breaker</option><option value="30">30 Amp Breaker</option><option value="40">40 Amp Breaker</option><option value="50">50 Amp Breaker</option><option value="60">60 Amp Breaker</option></select></div>
+        
+          </div>
+        </div>
+        <div class="result-panel" aria-live="polite">
+          <span class="result-eyebrow">Instant 2027 Estimate</span>
+          <div id="res-main" class="big-result">Calculating...</div>
+          <p id="res-sub" class="big-sub"></p>
+          <div class="res-grid">
+            <div class="res-box"><strong id="r1" class="good">--</strong><span>Safety Status</span></div>
+            <div class="res-box"><strong id="r2">--</strong><span>80% Safe Limit</span></div>
+            <div class="res-box"><strong id="r3">--</strong><span>Safe Continuous W</span></div>
+            <div class="res-box"><strong id="r4">--</strong><span>Peak Breaker W</span></div>
+          </div>
+          <p id="res-note" class="res-note"></p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <h2>What This Result Means in Plain English</h2>
+        <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:10px;margin:12px 0 22px;">
+          <li>Simple formula: Amps = Watts divided by Volts. A 1,500W heater on a 120V outlet pulls 12.5 Amps.</li><li>Electrical safety code limits continuous loads (anything running 3+ hours like EV chargers or heaters) to 80% of the breaker rating.</li><li>That is why a 15A bedroom circuit safely holds 1,440W continuous (12A), and why plugging two space heaters into one circuit trips the breaker.</li>
+        </ul>
+        <h3>How the Math Works</h3>
+        <div class="formula-box">Amps = Watts / Volts | Safe Continuous Load = Breaker Amps x 0.80 x Volts</div>
+        <p style="color:var(--ink-muted);margin:10px 0 0;"><strong>2027 Worked Example:</strong> A 1,500W heater on 120V draws 12.5A. On a 15A breaker (80% safe continuous limit = 12A / 1,440W), it uses nearly the entire circuit by itself.</p>
+      </div>
+
+      <div class="guide-cta">
+        <div>
+          <span class="eyebrow" style="margin-bottom:8px;">Companion 2027 Guide</span>
+          <h3 style="margin-bottom:4px;">Watts, Amps & Volts Made Simple: Home Breaker Safety Guide (2027)</h3>
+          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Read the full plain-English breakdown, reference tables, and buying tips.</p>
+        </div>
+        <a href="/guides/watts-amps-volts-circuit-safety-guide-2027.html" class="btn btn-primary">Read the 2027 Guide &rarr;</a>
+      </div>
+
+      <div style="margin-top:44px;">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list"><details class="faq-item"><summary>How many watts can a 15-amp 120V circuit handle?</summary><p>Peak is 1,800W (15A x 120V), and the safe continuous limit for 3+ hours is 1,440W (12A).</p></details><details class="faq-item"><summary>Why does a 48A EV charger need a 60A breaker?</summary><p>Because of the 80% continuous rule: 60A x 0.80 = 48A. Putting a 48A charger on a 50A breaker violates code and overheats the wire.</p></details><details class="faq-item"><summary>Can I run a space heater and a gaming PC on the same 15A breaker?</summary><p>Usually no. A 1,500W heater (12.5A) plus a 500W PC (4.2A) totals 16.7A, which will trip a 15A breaker.</p></details></div>
+      </div>
+
+      <div style="margin-top:52px;">
+        <h2>Related Calculators</h2>
+        <div class="grid-3" style="margin-top:16px;"><a class="card" href="/tools/appliance-cost.html"><span class="card-cat">Home Bill & HVAC</span><h3>Appliance Electricity Cost Calculator</h3><p>Click any common home appliance to see its exact hourly, monthly, and yearly electricity cost.</p><span class="card-link">Open Calculator &rarr;</span></a><a class="card" href="/tools/heat-pump-vs-gas.html"><span class="card-cat">Home Bill & HVAC</span><h3>Heat Pump vs Gas Furnace Cost Calculator</h3><p>Compare your monthly winter heating bill between an electric heat pump and a natural gas furnace.</p><span class="card-link">Open Calculator &rarr;</span></a><a class="card" href="/tools/ac-btu-cost.html"><span class="card-cat">Home Bill & HVAC</span><h3>AC & Mini-Split BTU + Monthly Cost Calculator</h3><p>Find the right AC BTU size for your room and estimate your monthly summer cooling bill.</p><span class="card-link">Open Calculator &rarr;</span></a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="/" class="brand">
+          <span class="brand-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></span>
+          <span>WattWise Hub</span>
+        </a>
+        <p style="font-size:14px;color:var(--ink-muted);max-width:34ch;margin:12px 0 0;">
+          Free plain-English calculators and 2027 guides for home electricity bills, solar panels, EV home charging, portable power stations, and backup generators.
+        </p>
+      </div>
+      <div>
+        <div class="footer-title">Popular Tools</div>
+        <ul class="footer-links">
+          <li><a href="/tools/power-station-runtime.html">Power Station Runtime</a></li>
+          <li><a href="/tools/ev-charging-cost.html">EV Home Charging Cost</a></li>
+          <li><a href="/tools/solar-payback-roi.html">Solar Payback &amp; ROI</a></li>
+          <li><a href="/tools/appliance-cost.html">Appliance kWh Bill</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Explore</div>
+        <ul class="footer-links">
+          <li><a href="/tools/">All 16 Calculators</a></li>
+          <li><a href="/guides/">All 16 Guides (2027)</a></li>
+          <li><a href="/about.html">Methodology &amp; About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Legal</div>
+        <ul class="footer-links">
+          <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="/terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2027 WattWise Hub. All rights reserved.</span>
+      <span>Built for everyday homeowners. Plain math, zero jargon.</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/wattwise-v1.js?v=1" defer></script>
+</body>
+</html>

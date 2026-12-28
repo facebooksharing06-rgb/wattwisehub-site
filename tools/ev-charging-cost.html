@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EV Home Charging Cost Calculator (2027 Rates) | WattWise Hub</title>
+  <meta name="description" content="Calculate how much it costs to charge an electric car at home in 2027. Includes battery size, 20% to 80% sessions, Level 1 vs Level 2 loss, and monthly bills.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://wattwisehub.com/tools/ev-charging-cost.html">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WattWise Hub">
+  <meta property="og:title" content="EV Home Charging Cost Calculator (2027 Rates) | WattWise Hub">
+  <meta property="og:description" content="Calculate how much it costs to charge an electric car at home in 2027. Includes battery size, 20% to 80% sessions, Level 1 vs Level 2 loss, and monthly bills.">
+  <meta property="og:url" content="https://wattwisehub.com/tools/ev-charging-cost.html">
+  <meta property="og:image" content="https://wattwisehub.com/assets/img/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EV Home Charging Cost Calculator (2027 Rates) | WattWise Hub">
+  <meta name="twitter:description" content="Calculate how much it costs to charge an electric car at home in 2027. Includes battery size, 20% to 80% sessions, Level 1 vs Level 2 loss, and monthly bills.">
+  <meta name="twitter:image" content="https://wattwisehub.com/assets/img/og-cover.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/wattwise-v1.css?v=1">
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V2Y52YBK43"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-V2Y52YBK43');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "EV Home Charging Cost Calculator",
+      "url": "https://wattwisehub.com/tools/ev-charging-cost.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Calculate how much it costs to charge an electric car at home in 2027. Includes battery size, 20% to 80% sessions, Level 1 vs Level 2 loss, and monthly bills."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does an EV add to my monthly electric bill?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Driving 1,000 miles a month at $0.18/kWh typically adds $55 to $65 per month to your home electric bill, compared to $120 to $160 in gasoline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my utility meter higher than my car app says?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your car app measures energy entering the battery, while your utility bills for the 8% to 15% lost as heat in the charger and cables."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is home charging cheaper than public Superchargers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Almost always. Public DC fast chargers commonly cost $0.35 to $0.55/kWh, which is 2x to 3x higher than home electricity."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://wattwisehub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculators",
+          "item": "https://wattwisehub.com/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "EV Home Charging Cost Calculator",
+          "item": "https://wattwisehub.com/tools/ev-charging-cost.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="/" class="brand" aria-label="WattWise Hub Home">
+      <span class="brand-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></span>
+      <span>WattWise Hub</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+    <ul class="nav-links">
+        <li><a href="/tools/" class="active">Calculators</a></li>
+        <li><a href="/guides/">2027 Guides</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+  <section class="hero" style="padding-bottom:24px;">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span><a href="/tools/">Calculators</a><span>/</span><span>EV Home Charging Cost Calculator</span>
+      </nav>
+      <span class="eyebrow">EV Charging & Savings</span>
+      <h1>EV Home Charging Cost Calculator</h1>
+      <p class="lead">Calculate exact per-session and monthly electricity bills for charging your EV at home in 2027.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container">
+      <div class="calc-layout" data-calc="ev-charging-cost">
+        <div class="calc-panel">
+          <span class="preset-label">Quick 1-Click Presets</span><div class="preset-row"><button type="button" class="preset-btn" data-preset='{"bat": 75, "sPct": 20, "tPct": 80, "rate": 0.18, "evEff": 0.9, "milesMo": 1000, "miKwh": 3.5}'>Tesla Model Y (75 kWh)</button><button type="button" class="preset-btn" data-preset='{"bat": 77, "sPct": 20, "tPct": 80, "rate": 0.18, "evEff": 0.9, "milesMo": 1000, "miKwh": 3.3}'>Hyundai Ioniq 5 (77 kWh)</button><button type="button" class="preset-btn" data-preset='{"bat": 131, "sPct": 20, "tPct": 80, "rate": 0.18, "evEff": 0.9, "milesMo": 1000, "miKwh": 2.2}'>Ford F-150 Lightning (131 kWh)</button><button type="button" class="preset-btn" data-preset='{"bat": 75, "sPct": 20, "tPct": 80, "rate": 0.1, "evEff": 0.9, "milesMo": 1000, "miKwh": 3.5}'>Off-Peak Rate ($0.10/kWh)</button></div>
+          <div class="field-grid">
+            
+          <div class="field"><label for="bat">EV Battery Size (kWh)</label><input id="bat" type="number" value="75" min="15" step="1"><small>Most sedans/SUVs: 60 to 85 kWh</small></div>
+          <div class="field"><label for="rate">Your Electricity Rate ($/kWh)</label><input id="rate" type="number" value="0.18" min="0.02" step="0.01"><small>2027 US average is ~$0.18/kWh</small></div>
+          <div class="field"><label for="sPct">Starting Battery (%)</label><input id="sPct" type="number" value="20" min="0" max="95" step="5"></div>
+          <div class="field"><label for="tPct">Target Battery (%)</label><input id="tPct" type="number" value="80" min="10" max="100" step="5"></div>
+          <div class="field"><label for="evEff">Charger Efficiency</label><select id="evEff"><option value="0.90" selected>Level 2 (240V) - ~90% efficient</option><option value="0.82">Level 1 (120V wall) - ~82% efficient</option></select></div>
+          <div class="field"><label for="milesMo">Monthly Miles Driven</label><input id="milesMo" type="number" value="1000" min="100" step="50"></div>
+          <div class="field full"><label for="miKwh">EV Efficiency (Miles per kWh)</label><input id="miKwh" type="number" value="3.4" min="1.5" max="5.5" step="0.1"><small>Sedans ~3.5 to 4.0 | Trucks ~2.1 to 2.5</small></div>
+        
+          </div>
+        </div>
+        <div class="result-panel" aria-live="polite">
+          <span class="result-eyebrow">Instant 2027 Estimate</span>
+          <div id="res-main" class="big-result">Calculating...</div>
+          <p id="res-sub" class="big-sub"></p>
+          <div class="res-grid">
+            <div class="res-box"><strong id="r1" class="good">--</strong><span>Monthly Home Bill</span></div>
+            <div class="res-box"><strong id="r2">--</strong><span>Cost Per 100 Miles</span></div>
+            <div class="res-box"><strong id="r3">--</strong><span>Energy Into Battery</span></div>
+            <div class="res-box"><strong id="r4">--</strong><span>Wall-to-Car Loss</span></div>
+          </div>
+          <p id="res-note" class="res-note"></p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <h2>What This Result Means in Plain English</h2>
+        <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:10px;margin:12px 0 22px;">
+          <li>Charging a 75 kWh EV from 20% to 80% at $0.18/kWh costs roughly $9.00 at home for around 160 to 180 miles of real driving.</li><li>A 240V Level 2 home charger wastes less power to heat (~10% loss) than a slow 120V wall plug (~18% loss).</li><li>Scheduling charging overnight on an off-peak utility plan can cut your monthly EV electricity bill nearly in half.</li>
+        </ul>
+        <h3>How the Math Works</h3>
+        <div class="formula-box">Grid kWh = (Battery kWh x (Target% - Start%)) / Efficiency | Session Cost = Grid kWh x Rate</div>
+        <p style="color:var(--ink-muted);margin:10px 0 0;"><strong>2027 Worked Example:</strong> Adding 60% (45 kWh net) to a 75 kWh battery on a 90% efficient Level 2 charger pulls 50 kWh from the wall. At $0.18/kWh, that charge costs $9.00.</p>
+      </div>
+
+      <div class="guide-cta">
+        <div>
+          <span class="eyebrow" style="margin-bottom:8px;">Companion 2027 Guide</span>
+          <h3 style="margin-bottom:4px;">EV Home Charging Cost Guide (2027): Real Monthly Bills Explained</h3>
+          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Read the full plain-English breakdown, reference tables, and buying tips.</p>
+        </div>
+        <a href="/guides/ev-home-charging-cost-guide-2027.html" class="btn btn-primary">Read the 2027 Guide &rarr;</a>
+      </div>
+
+      <div style="margin-top:44px;">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list"><details class="faq-item"><summary>How much does an EV add to my monthly electric bill?</summary><p>Driving 1,000 miles a month at $0.18/kWh typically adds $55 to $65 per month to your home electric bill, compared to $120 to $160 in gasoline.</p></details><details class="faq-item"><summary>Why is my utility meter higher than my car app says?</summary><p>Your car app measures energy entering the battery, while your utility bills for the 8% to 15% lost as heat in the charger and cables.</p></details><details class="faq-item"><summary>Is home charging cheaper than public Superchargers?</summary><p>Almost always. Public DC fast chargers commonly cost $0.35 to $0.55/kWh, which is 2x to 3x higher than home electricity.</p></details></div>
+      </div>
+
+      <div style="margin-top:52px;">
+        <h2>Related Calculators</h2>
+        <div class="grid-3" style="margin-top:16px;"><a class="card" href="/tools/ev-charging-time.html"><span class="card-cat">EV Charging & Savings</span><h3>EV Charging Time Calculator</h3><p>Compare Level 1 wall outlets vs 240V Level 2 home chargers in hours and miles added per hour.</p><span class="card-link">Open Calculator &rarr;</span></a><a class="card" href="/tools/ev-vs-gas-savings.html"><span class="card-cat">EV Charging & Savings</span><h3>EV vs Gas Car Fuel Savings Calculator</h3><p>Compare your real yearly and 5-year fuel costs between a gas car and an EV.</p><span class="card-link">Open Calculator &rarr;</span></a><a class="card" href="/tools/ev-tou-savings.html"><span class="card-cat">EV Charging & Savings</span><h3>Off-Peak EV Charging Savings Calculator</h3><p>See how much money you save each year by scheduling overnight off-peak EV charging.</p><span class="card-link">Open Calculator &rarr;</span></a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="/" class="brand">
+          <span class="brand-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></span>
+          <span>WattWise Hub</span>
+        </a>
+        <p style="font-size:14px;color:var(--ink-muted);max-width:34ch;margin:12px 0 0;">
+          Free plain-English calculators and 2027 guides for home electricity bills, solar panels, EV home charging, portable power stations, and backup generators.
+        </p>
+      </div>
+      <div>
+        <div class="footer-title">Popular Tools</div>
+        <ul class="footer-links">
+          <li><a href="/tools/power-station-runtime.html">Power Station Runtime</a></li>
+          <li><a href="/tools/ev-charging-cost.html">EV Home Charging Cost</a></li>
+          <li><a href="/tools/solar-payback-roi.html">Solar Payback &amp; ROI</a></li>
+          <li><a href="/tools/appliance-cost.html">Appliance kWh Bill</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Explore</div>
+        <ul class="footer-links">
+          <li><a href="/tools/">All 16 Calculators</a></li>
+          <li><a href="/guides/">All 16 Guides (2027)</a></li>
+          <li><a href="/about.html">Methodology &amp; About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Legal</div>
+        <ul class="footer-links">
+          <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="/terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2027 WattWise Hub. All rights reserved.</span>
+      <span>Built for everyday homeowners. Plain math, zero jargon.</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/wattwise-v1.js?v=1" defer></script>
+</body>
+</html>
