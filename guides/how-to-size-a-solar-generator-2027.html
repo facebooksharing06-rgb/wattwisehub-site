@@ -57,26 +57,42 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is the difference between running watts and surge watts?",
+          "name": "Can a solar generator power my whole house?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Running watts are what an appliance uses every minute. Surge watts are the brief 1 to 2 second spike when a fridge compressor or pump first kicks on."
+            "text": "A single 2,000 Wh to 3,600 Wh solar generator powers essential circuits like fridges, lights, routers, and a furnace blower, not central AC or electric dryers. Whole-home backup usually requires 10,000 Wh to 20,000 Wh+."
           }
         },
         {
           "@type": "Question",
-          "name": "Can a 1,000 Wh solar generator run a whole house?",
+          "name": "How many solar panels do I need to run a fridge nonstop?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. A 1,000 Wh unit is built for essentials like Wi-Fi, laptops, lights, and a few hours of a fridge. Whole-home backup starts at 3,600 Wh to 10,000+ Wh."
+            "text": "A typical fridge uses 2,500 Wh to 3,200 Wh per day. You generally need a 2,048 Wh+ battery paired with 600W to 800W of solar panels to keep it running indefinitely in sunny weather."
           }
         },
         {
           "@type": "Question",
-          "name": "How many solar panels do I need to refill a 2,000 Wh battery in one day?",
+          "name": "Can I run a solar generator indoors?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "With 4.5 peak sun hours and normal cloud/angle losses, you need roughly 550W to 600W of solar panels."
+            "text": "Yes. Unlike gas or propane generators, solar generators produce zero carbon monoxide fumes and run nearly silent, making them completely safe for apartments and bedrooms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will solar panels still charge my generator when it is cloudy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but slowly. Heavy cloud cover typically drops solar output to 10% to 25% of the panel's rated wattage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do solar generators work with a home transfer switch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Models with a 30A TT-30 or L14-30 output port can plug directly into a licensed electrician-installed manual transfer switch or generator inlet box."
           }
         }
       ]
@@ -128,11 +144,12 @@
   <section class="hero" style="padding-bottom:24px;">
     <div class="container prose">
       <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="/">Home</a><span>/</span><a href="/guides/">2027 Guides</a><span>/</span><span>Power Stations & Generators</span>
+        <a href="/">Home</a><span>/</span><a href="/guides/">2027 Guides</a><span>/</span><span>Power Stations &amp; Generators</span>
       </nav>
       <span class="eyebrow">2027 Plain-English Guide</span>
       <h1>How to Size a Solar Generator for Home Outages (2027 Plain Guide)</h1>
       <p class="lead">Choosing a solar generator is easy once you stop looking at marketing names and check three simple numbers: battery Wh, surge watts, and recharge panels.</p>
+      <p style="font-size:13.5px;color:var(--ink-muted);margin-top:10px;">Updated for 2027 &middot; Written in plain everyday English &middot; 5 min read</p>
     </div>
   </section>
 
@@ -141,34 +158,81 @@
       <div class="guide-cta" style="margin-top:0;">
         <div>
           <h3 style="margin-bottom:4px;">Want Your Exact Numbers?</h3>
-          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Plug your own watts, rates, or battery size into our free interactive calculator.</p>
+          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Plug your own watts, utility rates, or battery size into our free interactive calculator.</p>
         </div>
         <a href="/tools/solar-generator-sizing.html" class="btn btn-primary">Open Solar Generator Sizing Calculator &rarr;</a>
+      </div>
+
+      <div class="info-box" style="margin:24px 0;">
+        <h2 style="margin-top:0;font-size:20px;">Key Takeaways (60-Second Summary)</h2>
+        <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:10px;margin:10px 0 0;">
+          <li>Sizing a solar generator requires matching three separate numbers: total daily watt-hours (battery size), peak startup watts (inverter size), and daily solar recharge watts (panel size).</li><li>A single 24-hour outage for a kitchen fridge, Wi-Fi, lights, and phone charging typically needs 2,500 Wh to 3,600 Wh of battery capacity or a 2,000 Wh station paired with 400W to 600W of solar.</li><li>In real weather, solar panels produce about 70% to 75% of their sticker wattage during 4 to 5 peak sun hours, so always oversize your panels by at least 25%.</li>
+        </ul>
       </div>
 
       <h2>Quick 2027 Reference Table</h2>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Use Case</th><th>Battery Size</th><th>Inverter Rating</th><th>Suggested Solar Input</th></tr></thead>
-          <tbody><tr><td>Phones, Wi-Fi, Lights, CPAP</td><td>500 to 1,000 Wh</td><td>600 to 1,200 W</td><td>100 to 200 W</td></tr><tr><td>Fridge + Home Office (1 Day)</td><td>1,500 to 2,500 Wh</td><td>1,800 to 2,400 W</td><td>400 to 600 W</td></tr><tr><td>Multi-Day Essentials + Freezer</td><td>3,000 to 6,000 Wh</td><td>3,000 to 3,600 W</td><td>800 to 1,200 W</td></tr></tbody>
+          <thead><tr><th>Home Backup Tier</th><th>Devices Covered (24h)</th><th>Daily Energy Needed</th><th>Recommended Battery</th><th>Recommended Solar Panels</th><th>2027 Typical Kit Cost</th></tr></thead>
+          <tbody><tr><td>Tier 1: Stay Connected</td><td>Wi-Fi, phones, 2 laptops, LED lamps</td><td>600 to 900 Wh</td><td>1,024 Wh</td><td>200W foldable</td><td>$550 to $850</td></tr><tr><td>Tier 2: Fridge + Essentials</td><td>Kitchen fridge, Wi-Fi, phones, fans, lights</td><td>2,200 to 2,800 Wh</td><td>2,048 Wh + solar</td><td>400W to 600W</td><td>$1,200 to $1,900</td></tr><tr><td>Tier 3: Multi-Day Comfort</td><td>Fridge, chest freezer, CPAP, TV, microwave</td><td>3,800 to 5,000 Wh</td><td>3,600 to 4,096 Wh</td><td>800W to 1,200W</td><td>$2,200 to $3,400</td></tr><tr><td>Tier 4: Whole-Circuit Backup</td><td>Fridge, freezer, well pump, furnace blower</td><td>6,000 to 9,000 Wh</td><td>6,000+ Wh (240V)</td><td>1,600W to 2,400W</td><td>$4,200 to $6,800</td></tr><tr><td>Medical / CPAP Focus</td><td>CPAP (DC), mini fridge for meds, lights</td><td>900 to 1,400 Wh</td><td>1,536 Wh</td><td>200W to 400W</td><td>$850 to $1,300</td></tr></tbody>
         </table>
       </div>
 
-      <h2>Step 1: List Only What Must Stay On</h2><p>During a blackout, skip central AC, electric dryers, and ovens. Focus on refrigeration, internet, medical devices, and phone charging.</p><h2>Step 2: Check Your Largest Startup Spike</h2><p>Even if your fridge averages 120W, its motor can briefly pull 800W to 1,200W when starting. Your power station inverter must clear that peak cleanly.</p><h2>Step 3: Match Solar Input to Your Weather</h2><p>If you live in a cloudy winter climate, double your panel wattage or plan to top up from a small gas generator when sun hours drop below 3 hours per day.</p>
+      <h2>Step 1: Add Up Your Real 24-Hour Watt-Hours (Not Just Peak Watts)</h2>
+      <p>Most homeowners oversize or undersize a solar generator because they only look at wattage instead of watt-hours. A 1,200W microwave sounds huge, but if you only run it for 10 minutes a day (0.17 hours), it uses just 200 Wh. Meanwhile, a quiet 120W kitchen fridge running for 24 hours uses 2,880 Wh in a single day.</p><p>Write down only the essential devices you truly need during a storm, estimate how many hours each runs in a 24-hour window, and multiply Watts by Hours. Then divide that total by 0.80 to account for real-world AC inverter and battery losses. That single number tells you how much battery capacity you need to survive one full day with zero sunlight.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>Kitchen fridge (120W avg x 24h) = 2,880 Wh/day.</li><li>Chest freezer (60W avg x 24h) = 1,440 Wh/day.</li><li>Wi-Fi router + modem (20W x 24h) = 480 Wh/day.</li><li>LED floor lamps x 3 (30W x 6h) = 180 Wh/day.</li></ul>
 
-      <h2>Exact Formula &amp; Worked Example</h2>
+      <h2>Step 2: Check Inverter Continuous and Surge Watts</h2>
+      <p>Battery size (Wh) controls how long your gear runs, while inverter size (W) controls what you can plug in at the same time. If your fridge, microwave, and coffee maker all run together, their combined watts must stay below the solar generator's continuous output rating.</p><p>Motors also pull a brief startup spike called surge watts for 1 to 2 seconds. A standard kitchen fridge averages 120W while running, but its compressor can spike to 700W to 1,000W at startup. A sump pump or window AC can surge 2 to 3 times its running watts. Choosing a unit with at least a 2,000W continuous inverter (and 3,000W+ surge) prevents annoying overload shutoffs.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>Under 1,000W inverter: Fine for electronics, CPAP, TVs, and small fans.</li><li>1,800W to 2,400W inverter: Handles a kitchen fridge, microwave, coffee maker, or sump pump.</li><li>3,600W+ split-phase 240V inverter: Required for 240V well pumps, electric dryers, or central AC soft-starts.</li></ul>
+
+      <h2>Step 3: Match Solar Panels to Your Location's Real Sun Hours</h2>
+      <p>A big battery without enough solar panels is only a one-day backup. If a hurricane or ice storm knocks out power for four days, your solar panels need to replace what you burn each day before sunset. Do not count total daylight hours from sunrise to sunset. Use Peak Sun Hours, which average 3.5 to 4.5 hours in northern states and 5 to 6 hours in southern states.</p><p>Because portable panels sit on the ground, warm up in the sun, and catch passing clouds, expect about 70% to 75% of their rated wattage. A 400W solar panel kit delivers around 280W to 300W in good sun, producing roughly 1,200 Wh to 1,500 Wh per sunny day. If your home essentials use 2,800 Wh per day, you need 800W of solar panels to stay energy-neutral.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>Check your station's max solar input voltage (Voc) before wiring panels in series so you never fry the MPPT charge controller.</li><li>Angle foldable panels toward the south and reposition them once at midday to gain 20% to 30% extra daily harvest.</li><li>Keep a dual-fuel gas backup or car alternator charger as a cloudy-week insurance policy if you live in a stormy northern climate.</li></ul>
+
+      <h2>Expandable Batteries vs. All-in-One Units in 2027</h2>
+      <p>One of the smartest upgrades in 2027 solar generators is modular expansion. Instead of lifting a single 100-pound monster battery, you can buy a 2,048 Wh core unit that weighs around 50 pounds and snap on a 2,048 Wh extra battery pack only when a major storm is forecast.</p><p>If you rent an apartment, stick to portable solar generators with standard extension cords. If you own your house and want to power hardwired items like your gas furnace blower or kitchen ceiling lights, ask an electrician to install a 6-circuit manual transfer switch ($500 to $900 installed) so you can plug your solar generator straight into your home panel safely.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>Never use a suicide cord (male-to-male plug) to backfeed a wall outlet; always use a proper transfer switch or interlock kit.</li><li>Compare cost per watt-hour including expansion batteries before locking into a brand ecosystem.</li></ul>
+
+      <h2>Exact Formula &amp; Real Homeowner Worked Examples</h2>
       <div class="formula-box">Required Wh = ((Watts x Hours) / 0.85) x 1.15 | Solar Panel Watts = Required Wh / (Peak Sun Hours x 0.80)</div>
-      <p><strong>Example:</strong> Running 250W for 8 hours equals 2,000 Wh of raw power. Adding inverter loss and safety margin recommends a ~2,706 Wh battery with at least 750W of solar panels to refill in one average sunny day.</p>
+      
+      <div class="info-box" style="margin:18px 0;">
+        <h3 style="margin-top:0;">Scenario 1: 24-Hour Apartment Blackout Kit</h3>
+        <p style="margin:8px 0;color:var(--ink-muted);">An apartment renter wants to run a 110W fridge for 24h (2,640 Wh), Wi-Fi at 15W for 24h (360 Wh), and two laptops/phones (200 Wh) for a total of 3,200 Wh/day, with a sunny balcony that fits 400W of panels (4 peak sun hours).</p>
+        <p style="margin:0;font-weight:600;color:var(--ink);">400W solar adds ~1,150 Wh/day (400 x 4 x 0.72). Net battery drain = 3,200 - 1,150 = 2,050 Wh. Dividing by 0.81 efficiency = 2,530 Wh needed. A 2,048 Wh station + 1,024 Wh expansion pack (3,072 Wh total) covers the outage with comfort.</p>
+      </div>
+      <div class="info-box" style="margin:18px 0;">
+        <h3 style="margin-top:0;">Scenario 2: Suburban Family Multi-Day Storm Setup</h3>
+        <p style="margin:8px 0;color:var(--ink-muted);">A family needs a fridge (120W x 24h = 2,880 Wh), chest freezer (60W x 24h = 1,440 Wh), LED lights + routers (400 Wh), and a gas furnace blower (400W x 4h = 1,600 Wh) = 6,320 Wh/day.</p>
+        <p style="margin:0;font-weight:600;color:var(--ink);">To survive 1 cloudy day without gas, they need 6,320 / 0.81 = ~7,800 Wh of battery, OR a 3,600 Wh core solar generator paired with 1,200W of solar panels (~3,600 Wh/day harvest) plus a small inverter generator for rainy days.</p>
+      </div>
 
-      <h2>Common Questions</h2>
-      <div class="faq-list"><details class="faq-item"><summary>What is the difference between running watts and surge watts?</summary><p>Running watts are what an appliance uses every minute. Surge watts are the brief 1 to 2 second spike when a fridge compressor or pump first kicks on.</p></details><details class="faq-item"><summary>Can a 1,000 Wh solar generator run a whole house?</summary><p>No. A 1,000 Wh unit is built for essentials like Wi-Fi, laptops, lights, and a few hours of a fridge. Whole-home backup starts at 3,600 Wh to 10,000+ Wh.</p></details><details class="faq-item"><summary>How many solar panels do I need to refill a 2,000 Wh battery in one day?</summary><p>With 4.5 peak sun hours and normal cloud/angle losses, you need roughly 550W to 600W of solar panels.</p></details></div>
+      <h2>5 Common Mistakes That Cost Homeowners Extra Money</h2>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:10px;margin:12px 0 26px;">
+        <li>Buying a huge 3,600 Wh battery with only one tiny 100W solar panel, which takes 5+ sunny days just to recharge once.</li><li>Ignoring the max solar input voltage (Voc) limit on the power station and accidentally damaging the solar port.</li><li>Assuming winter storm days will deliver 6 full hours of bright sunshine (plan for 1 to 2 peak sun hours during overcast weather).</li><li>Forgetting that a gas furnace still needs 400W to 600W of electricity to run its igniter and blower fan.</li><li>Putting heavy 90+ pound solar generators on upper floors or narrow closets without checking weight and ventilation clearance.</li>
+      </ul>
 
-      <div class="guide-cta" style="margin-top:36px;">
+      <h2>Frequently Asked Questions (2027)</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Can a solar generator power my whole house?</summary><p>A single 2,000 Wh to 3,600 Wh solar generator powers essential circuits like fridges, lights, routers, and a furnace blower, not central AC or electric dryers. Whole-home backup usually requires 10,000 Wh to 20,000 Wh+.</p></details><details class="faq-item"><summary>How many solar panels do I need to run a fridge nonstop?</summary><p>A typical fridge uses 2,500 Wh to 3,200 Wh per day. You generally need a 2,048 Wh+ battery paired with 600W to 800W of solar panels to keep it running indefinitely in sunny weather.</p></details><details class="faq-item"><summary>Can I run a solar generator indoors?</summary><p>Yes. Unlike gas or propane generators, solar generators produce zero carbon monoxide fumes and run nearly silent, making them completely safe for apartments and bedrooms.</p></details><details class="faq-item"><summary>Will solar panels still charge my generator when it is cloudy?</summary><p>Yes, but slowly. Heavy cloud cover typically drops solar output to 10% to 25% of the panel's rated wattage.</p></details><details class="faq-item"><summary>Do solar generators work with a home transfer switch?</summary><p>Yes. Models with a 30A TT-30 or L14-30 output port can plug directly into a licensed electrician-installed manual transfer switch or generator inlet box.</p></details>
+      </div>
+
+      <div class="guide-cta">
         <div>
-          <h3 style="margin-bottom:4px;">Run Your Custom Estimate Now</h3>
-          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">No sign-up, instant math, works on phone or desktop.</p>
+          <h3 style="margin-bottom:4px;">Run Your Own 2027 Estimate Now</h3>
+          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Free, instant, no sign-up required. Works right in your browser.</p>
         </div>
         <a href="/tools/solar-generator-sizing.html" class="btn btn-primary">Launch Calculator &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:12px;">
+    <div class="container">
+      <h2 style="margin-bottom:18px;">Related 2027 Guides</h2>
+      <div class="grid-3">
+        <a class="card" href="/guides/portable-power-station-runtime-guide-2027.html"><span class="card-cat">Power Stations &amp; Generators</span><h3>Portable Power Station Runtime Guide (2027): Real Hours Explained Simply</h3><p>See how many real hours your EcoFlow, Jackery, or Bluetti will run your fridge, CPAP, or Wi-Fi.</p><span class="card-link">Read 2027 Guide &rarr;</span></a><a class="card" href="/guides/backup-generator-wattage-guide-2027.html"><span class="card-cat">Power Stations &amp; Generators</span><h3>Backup Generator Wattage Guide (2027): Running vs Starting Watts</h3><p>Check off your home appliances to see the exact running and starting generator watts you need.</p><span class="card-link">Read 2027 Guide &rarr;</span></a><a class="card" href="/guides/gas-vs-propane-generator-fuel-cost-2027.html"><span class="card-cat">Power Stations &amp; Generators</span><h3>Gas vs Propane Backup Generator Fuel Cost Guide (2027)</h3><p>Compare gasoline vs propane outage fuel costs and see how many hours one tank lasts.</p><span class="card-link">Read 2027 Guide &rarr;</span></a>
       </div>
     </div>
   </section>

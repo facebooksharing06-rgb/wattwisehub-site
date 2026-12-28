@@ -57,26 +57,42 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Do heat pumps still work below freezing?",
+          "name": "Is a heat pump cheaper to run than a gas furnace in 2027?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Modern cold-climate inverter heat pumps work down to -5F to -15F, though their efficiency (COP) drops as outdoor temperatures fall."
+            "text": "It depends on your local rates. Heat pumps are usually cheaper where electricity is under $0.15/kWh or when replacing propane/oil. Natural gas is usually cheaper where electricity is above $0.22/kWh and gas is under $1.50/therm."
           }
         },
         {
           "@type": "Question",
-          "name": "Why is my neighbor's heat pump cheaper to run than mine?",
+          "name": "Do heat pumps work when it is below freezing outside?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Electricity rates vary wildly by state (from $0.11/kWh in the Pacific Northwest to $0.35+/kWh in California and New England)."
+            "text": "Yes. Modern cold-climate inverter heat pumps operate efficiently down to 5F and -10F, though their efficiency drops compared to mild 45F weather."
           }
         },
         {
           "@type": "Question",
-          "name": "When is a gas furnace clearly cheaper to run?",
+          "name": "What is a dual-fuel (hybrid) heat pump system?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Whenever your electricity rate is high ($0.25+/kWh) and natural gas stays cheap ($1.20/therm or lower)."
+            "text": "It pairs an electric heat pump with a gas furnace. The heat pump cools your home in summer and heats efficiently in mild weather, while the gas furnace automatically takes over during bitter cold snaps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a residential heat pump last?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A properly maintained heat pump typically lasts 12 to 15 years, slightly shorter than a gas furnace (15 to 20 years) because the heat pump runs both summer and winter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a heat pump also cool my house in summer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A heat pump is literally a two-way air conditioner: in summer it moves indoor heat outside, and in winter it reverses the valve to move outdoor heat inside."
           }
         }
       ]
@@ -128,11 +144,12 @@
   <section class="hero" style="padding-bottom:24px;">
     <div class="container prose">
       <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="/">Home</a><span>/</span><a href="/guides/">2027 Guides</a><span>/</span><span>Home Bill & HVAC</span>
+        <a href="/">Home</a><span>/</span><a href="/guides/">2027 Guides</a><span>/</span><span>Home Bill &amp; HVAC</span>
       </nav>
       <span class="eyebrow">2027 Plain-English Guide</span>
       <h1>Heat Pump vs Gas Furnace Cost Guide (2027): Simple Breakeven Math</h1>
       <p class="lead">Contractors often push whichever system they prefer to install. Here is the simple local rate check that tells you which one actually lowers your winter bill.</p>
+      <p style="font-size:13.5px;color:var(--ink-muted);margin-top:10px;">Updated for 2027 &middot; Written in plain everyday English &middot; 5 min read</p>
     </div>
   </section>
 
@@ -141,34 +158,81 @@
       <div class="guide-cta" style="margin-top:0;">
         <div>
           <h3 style="margin-bottom:4px;">Want Your Exact Numbers?</h3>
-          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Plug your own watts, rates, or battery size into our free interactive calculator.</p>
+          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Plug your own watts, utility rates, or battery size into our free interactive calculator.</p>
         </div>
         <a href="/tools/heat-pump-vs-gas.html" class="btn btn-primary">Open Heat Pump vs Gas Furnace Cost Calculator &rarr;</a>
+      </div>
+
+      <div class="info-box" style="margin:24px 0;">
+        <h2 style="margin-top:0;font-size:20px;">Key Takeaways (60-Second Summary)</h2>
+        <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:10px;margin:10px 0 0;">
+          <li>A heat pump does not create heat from scratch; it moves heat from outdoor air into your house, delivering 2.5 to 3.5 units of heat for every 1 unit of electricity (250% to 350% efficiency).</li><li>At 2027 U.S. average rates ($0.17/kWh electricity vs. $1.45/therm natural gas), a modern heat pump and a 95% gas furnace cost almost the same to run, with local utility rates deciding the winner.</li><li>Simple breakeven rule: If your electric rate ($/kWh) is less than 10% of your gas rate ($/therm), a heat pump is usually cheaper to run. If electricity is expensive and gas is cheap, natural gas wins.</li>
+        </ul>
       </div>
 
       <h2>Quick 2027 Reference Table</h2>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Local Utility Rates</th><th>Heat Pump (COP 3.0)</th><th>Gas Furnace (90% AFUE)</th><th>Cheaper to Run</th></tr></thead>
-          <tbody><tr><td>$0.12/kWh vs $1.50/therm</td><td>$11.72 / MMBTU</td><td>$16.67 / MMBTU</td><td>Heat Pump (~30% cheaper)</td></tr><tr><td>$0.18/kWh vs $1.50/therm</td><td>$17.58 / MMBTU</td><td>$16.67 / MMBTU</td><td>Nearly Tied</td></tr><tr><td>$0.30/kWh vs $1.40/therm</td><td>$29.31 / MMBTU</td><td>$15.56 / MMBTU</td><td>Gas Furnace (~47% cheaper)</td></tr></tbody>
+          <thead><tr><th>Local Energy Rate Combo (2027)</th><th>Electric Rate</th><th>Gas Rate</th><th>Heat Pump (COP 3.0) Cost / Million BTU</th><th>95% Gas Furnace Cost / Million BTU</th><th>Cheaper to Run</th></tr></thead>
+          <tbody><tr><td>Cheap Power / Avg Gas (PNW, South)</td><td>$0.12 / kWh</td><td>$1.50 / therm</td><td>$11.72</td><td>$15.79</td><td>Heat Pump (-26%)</td></tr><tr><td>U.S. Average Power &amp; Gas</td><td>$0.17 / kWh</td><td>$1.45 / therm</td><td>$16.61</td><td>$15.26</td><td>Near Tie (Gas -8%)</td></tr><tr><td>Expensive Power / Cheap Gas (NE)</td><td>$0.28 / kWh</td><td>$1.40 / therm</td><td>$27.36</td><td>$14.74</td><td>Gas Furnace (-46%)</td></tr><tr><td>Expensive Power / Expensive Gas</td><td>$0.30 / kWh</td><td>$2.40 / therm</td><td>$29.31</td><td>$25.26</td><td>Gas Furnace (-14%)</td></tr><tr><td>Heat Pump vs. Propane ($2.80/gal)</td><td>$0.17 / kWh</td><td>$3.06 / therm eq.</td><td>$16.61</td><td>$32.21</td><td>Heat Pump (-48%)</td></tr><tr><td>Heat Pump vs. Heating Oil ($3.60/gal)</td><td>$0.17 / kWh</td><td>$2.60 / therm eq.</td><td>$16.61</td><td>$30.59</td><td>Heat Pump (-46%)</td></tr></tbody>
         </table>
       </div>
 
-      <h2>The Quick 10% Rule of Thumb</h2><p>Take your gas price per therm and multiply by 0.10. If your electricity rate per kWh is lower than that number, a modern heat pump will usually beat gas.</p><h2>Remember Cooling Too</h2><p>A heat pump replaces both your furnace AND your central air conditioner in one unit, which helps if your old AC already needs replacing.</p><h2>Check Dual-Fuel Switchover Temperature</h2><p>If you keep a gas backup furnace with a heat pump, set the thermostat switchover right around 30F to 35F for the lowest combined bill.</p>
+      <h2>Why Heat Pumps Beat Propane and Oil Almost Everywhere, But Tie With Natural Gas</h2>
+      <p>Online debates about heat pumps vs. gas furnaces get heated because people forget that utility prices vary wildly by zip code. Compared to delivered propane, heating oil, or old electric baseboard heaters, a modern heat pump is a financial landslide, cutting winter heating bills by 35% to 55% in almost every U.S. state.</p><p>Compared to piped natural gas, the math is much closer. Because natural gas is relatively inexpensive in much of the U.S. ($1.20 to $1.60 per therm), a 95% condensing gas furnace can beat a heat pump in states where electricity costs $0.22+/kWh, while a heat pump beats natural gas in mild-winter or low-electricity states ($0.11 to $0.15/kWh).</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>1 therm of natural gas = 100,000 BTU. 1 kWh of electricity = 3,412 BTU.</li><li>Because a heat pump has a COP (efficiency multiplier) of 2.5 to 3.5, 1 kWh of electricity delivers roughly 8,500 to 12,000 BTU of heat into your living room.</li></ul>
 
-      <h2>Exact Formula &amp; Worked Example</h2>
+      <h2>The Cold Weather Question: Do Heat Pumps Work Below Freezing?</h2>
+      <p>Older heat pumps from the 1990s struggled below 30F and kicked on expensive electric resistance backup strips that tripled electric bills. Modern 2027 cold-climate inverter heat pumps (from Mitsubishi, Fujitsu, Bosch, Carrier, and others) keep delivering strong heat down to 5F and even -10F.</p><p>However, physics still applies: as outdoor air gets colder, a heat pump's efficiency (COP) drops from ~3.5 at 45F down to ~2.0 at 10F. That means in very cold northern climates with cheap natural gas, a <strong>Dual-Fuel Hybrid System</strong> (a heat pump paired with a gas furnace backup) is often the smartest setup: the heat pump handles mild 30F to 60F days cheaply, and the gas furnace automatically takes over during bitter 10F cold snaps.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>Dual-fuel switchover temperature (economic balance point) is usually set between 25F and 35F depending on your local gas and electric prices.</li><li>Remember a heat pump ALSO replaces your central air conditioner in summer, so you only buy one outdoor machine instead of two.</li></ul>
+
+      <h2>Upfront Cost and Rebates in 2027</h2>
+      <p>Replacing a dead AC plus gas furnace together often costs roughly the same as installing a quality central heat pump system ($9,000 to $16,000 installed depending on ductwork and home size). If your gas furnace is only 5 years old and working great, ripping it out early rarely pays back on monthly bill savings alone.</p><p>The best moment to switch is when your old central AC dies: upgrading from a standard AC unit to a heat pump typically adds only $1,500 to $3,000 to the replacement quote, and state or utility rebates ($500 to $3,000 in many areas) frequently cover that entire gap.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>If switching to an all-electric heat pump lets you shut off your gas account completely, do not forget to add $200 to $350/year in eliminated monthly gas connection fees to your savings!</li></ul>
+
+      <h2>Comfort Differences Homeowners Notice Immediately</h2>
+      <p>A gas furnace blasts short bursts of hot 130F air and then shuts off, causing noticeable temperature swings. A variable-speed inverter heat pump runs longer at gentle, whisper-quiet speeds, delivering steady 95F to 105F air that keeps rooms evenly comfortable.</p><p>Because heat pumps work best at steady temperatures, avoid huge 10-degree overnight thermostat setbacks in winter, which can trigger expensive auxiliary electric backup strips when trying to warm the house back up at 7 AM.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>Keep winter thermostat setbacks small (2 to 3 degrees max) on a heat pump for the lowest electric bills.</li></ul>
+
+      <h2>Exact Formula &amp; Real Homeowner Worked Examples</h2>
       <div class="formula-box">Heat Pump $/MMBTU = (293.07 / COP) x $/kWh | Gas $/MMBTU = (10 / AFUE) x $/Therm</div>
-      <p><strong>Example:</strong> At $0.18/kWh (COP 3.0), heat pump heat costs $17.58/MMBTU. At $1.50/therm (85% AFUE), gas heat costs $17.65/MMBTU (nearly tied).</p>
+      
+      <div class="info-box" style="margin:18px 0;">
+        <h3 style="margin-top:0;">Scenario 1: Pacific Northwest Home ($0.13/kWh Electric vs. $1.55/therm Gas)</h3>
+        <p style="margin:8px 0;color:var(--ink-muted);">A home needs 500 therms (50 million BTU) of winter heat. Heat pump seasonal COP = 3.1; gas furnace AFUE = 92%.</p>
+        <p style="margin:0;font-weight:600;color:var(--ink);">Gas furnace cost = (500 / 0.92) x $1.55 = $842/winter. Heat pump cost = (50,000,000 / (3,412 x 3.1)) x $0.13 = 4,727 kWh x $0.13 = $615/winter. Heat pump saves $227/year.</p>
+      </div>
+      <div class="info-box" style="margin:18px 0;">
+        <h3 style="margin-top:0;">Scenario 2: New England Home Replacing Heating Oil ($3.60/gal) With Cold-Climate Heat Pump</h3>
+        <p style="margin:8px 0;color:var(--ink-muted);">A home uses 700 gallons of heating oil (~82 million BTU delivered at 85% efficiency) vs. a cold-climate heat pump (COP 2.6) at $0.24/kWh.</p>
+        <p style="margin:0;font-weight:600;color:var(--ink);">Heating oil cost = 700 x $3.60 = $2,520/winter. Heat pump cost = (82,000,000 / (3,412 x 2.6)) x $0.24 = 9,243 kWh x $0.24 = $2,218/winter (saving ~$302/yr, or $900+/yr with rooftop solar).</p>
+      </div>
 
-      <h2>Common Questions</h2>
-      <div class="faq-list"><details class="faq-item"><summary>Do heat pumps still work below freezing?</summary><p>Modern cold-climate inverter heat pumps work down to -5F to -15F, though their efficiency (COP) drops as outdoor temperatures fall.</p></details><details class="faq-item"><summary>Why is my neighbor's heat pump cheaper to run than mine?</summary><p>Electricity rates vary wildly by state (from $0.11/kWh in the Pacific Northwest to $0.35+/kWh in California and New England).</p></details><details class="faq-item"><summary>When is a gas furnace clearly cheaper to run?</summary><p>Whenever your electricity rate is high ($0.25+/kWh) and natural gas stays cheap ($1.20/therm or lower).</p></details></div>
+      <h2>5 Common Mistakes That Cost Homeowners Extra Money</h2>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:10px;margin:12px 0 26px;">
+        <li>Using a huge 10-degree overnight thermostat setback on a heat pump, which triggers expensive electric resistance backup strips every morning.</li><li>Installing an oversized heat pump that short-cycles all winter instead of running steadily at peak efficiency.</li><li>Switching from natural gas to a heat pump in a $0.30/kWh state without checking a dual-fuel hybrid setup first.</li><li>Forgetting to factor in eliminated fixed monthly gas service fees ($20 to $30/mo) when going 100% electric.</li><li>Skipping a proper Manual J heat-load calculation and letting a contractor guess tonnage by square footage alone.</li>
+      </ul>
 
-      <div class="guide-cta" style="margin-top:36px;">
+      <h2>Frequently Asked Questions (2027)</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Is a heat pump cheaper to run than a gas furnace in 2027?</summary><p>It depends on your local rates. Heat pumps are usually cheaper where electricity is under $0.15/kWh or when replacing propane/oil. Natural gas is usually cheaper where electricity is above $0.22/kWh and gas is under $1.50/therm.</p></details><details class="faq-item"><summary>Do heat pumps work when it is below freezing outside?</summary><p>Yes. Modern cold-climate inverter heat pumps operate efficiently down to 5F and -10F, though their efficiency drops compared to mild 45F weather.</p></details><details class="faq-item"><summary>What is a dual-fuel (hybrid) heat pump system?</summary><p>It pairs an electric heat pump with a gas furnace. The heat pump cools your home in summer and heats efficiently in mild weather, while the gas furnace automatically takes over during bitter cold snaps.</p></details><details class="faq-item"><summary>How long does a residential heat pump last?</summary><p>A properly maintained heat pump typically lasts 12 to 15 years, slightly shorter than a gas furnace (15 to 20 years) because the heat pump runs both summer and winter.</p></details><details class="faq-item"><summary>Does a heat pump also cool my house in summer?</summary><p>Yes. A heat pump is literally a two-way air conditioner: in summer it moves indoor heat outside, and in winter it reverses the valve to move outdoor heat inside.</p></details>
+      </div>
+
+      <div class="guide-cta">
         <div>
-          <h3 style="margin-bottom:4px;">Run Your Custom Estimate Now</h3>
-          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">No sign-up, instant math, works on phone or desktop.</p>
+          <h3 style="margin-bottom:4px;">Run Your Own 2027 Estimate Now</h3>
+          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Free, instant, no sign-up required. Works right in your browser.</p>
         </div>
         <a href="/tools/heat-pump-vs-gas.html" class="btn btn-primary">Launch Calculator &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:12px;">
+    <div class="container">
+      <h2 style="margin-bottom:18px;">Related 2027 Guides</h2>
+      <div class="grid-3">
+        <a class="card" href="/guides/home-appliance-electricity-cost-guide-2027.html"><span class="card-cat">Home Bill &amp; HVAC</span><h3>Highest-Wattage Home Appliances Driving Up Your 2027 Electric Bill</h3><p>Click any common home appliance to see its exact hourly, monthly, and yearly electricity cost.</p><span class="card-link">Read 2027 Guide &rarr;</span></a><a class="card" href="/guides/ac-and-mini-split-btu-sizing-guide-2027.html"><span class="card-cat">Home Bill &amp; HVAC</span><h3>AC &amp; Mini-Split BTU Sizing and Cooling Cost Guide (2027)</h3><p>Find the right AC BTU size for your room and estimate your monthly summer cooling bill.</p><span class="card-link">Read 2027 Guide &rarr;</span></a><a class="card" href="/guides/watts-amps-volts-circuit-safety-guide-2027.html"><span class="card-cat">Home Bill &amp; HVAC</span><h3>Watts, Amps &amp; Volts Made Simple: Home Breaker Safety Guide (2027)</h3><p>Convert Watts to Amps and check if your devices safely fit on a 15A, 20A, 30A, or 50A breaker.</p><span class="card-link">Read 2027 Guide &rarr;</span></a>
       </div>
     </div>
   </section>

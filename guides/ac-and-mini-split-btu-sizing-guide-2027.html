@@ -57,26 +57,42 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How many BTU do I need for a 400 sq ft room?",
+          "name": "How many BTUs do I need for a 400 sq ft room?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Most 400 sq ft rooms fit cleanly with a 9,000 BTU or 10,000 BTU unit (12,000 BTU if it gets heavy afternoon sun or includes a kitchen)."
+            "text": "A 400 sq ft room typically needs 9,000 to 10,000 BTU (or 12,000 BTU if it has high ceilings, poor insulation, or intense afternoon west-facing sun)."
           }
         },
         {
           "@type": "Question",
-          "name": "How many watts does a 12,000 BTU (1-ton) AC use?",
+          "name": "How much does it cost to run a 10,000 BTU AC for 8 hours?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "An older 12,000 BTU window unit draws ~1,000W to 1,200W when running, while a high-efficiency inverter mini-split often cruises at 400W to 700W."
+            "text": "At $0.17/kWh, a standard 10,000 BTU window AC (~900W running, cycling ~70% of the time) costs roughly $0.85 to $1.10 per 8-hour night, or $25 to $33 per month."
           }
         },
         {
           "@type": "Question",
-          "name": "Does setting the thermostat to 60F cool the room faster?",
+          "name": "What does SEER2 mean in plain English?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Standard ACs blow cold air at the same speed whether set to 60F or 72F; setting it lower just wastes power."
+            "text": "SEER2 is simply 'miles per gallon' for air conditioners. Higher SEER2 means more cooling per dollar of electricity. Moving from a 10 SEER unit to a 20 SEER2 mini-split cuts electricity use roughly in half."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my AC blowing cold air but the room still feels humid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The unit is likely oversized for the room and shutting off too quickly before it can pull moisture out of the air, or the fan is set to 'ON' instead of 'AUTO'."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a 12,000 BTU mini-split run on a normal 120V circuit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, many 9,000 BTU and 12,000 BTU mini-splits come in 115V/120V models that draw under 10 to 12 amps, though 18,000 BTU+ units generally require a 240V circuit."
           }
         }
       ]
@@ -128,11 +144,12 @@
   <section class="hero" style="padding-bottom:24px;">
     <div class="container prose">
       <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="/">Home</a><span>/</span><a href="/guides/">2027 Guides</a><span>/</span><span>Home Bill & HVAC</span>
+        <a href="/">Home</a><span>/</span><a href="/guides/">2027 Guides</a><span>/</span><span>Home Bill &amp; HVAC</span>
       </nav>
       <span class="eyebrow">2027 Plain-English Guide</span>
-      <h1>AC & Mini-Split BTU Sizing and Cooling Cost Guide (2027)</h1>
+      <h1>AC &amp; Mini-Split BTU Sizing and Cooling Cost Guide (2027)</h1>
       <p class="lead">Picking the right AC size takes 30 seconds once you know your square footage. Here is the quick chart and how to avoid the #1 sizing mistake.</p>
+      <p style="font-size:13.5px;color:var(--ink-muted);margin-top:10px;">Updated for 2027 &middot; Written in plain everyday English &middot; 5 min read</p>
     </div>
   </section>
 
@@ -141,34 +158,81 @@
       <div class="guide-cta" style="margin-top:0;">
         <div>
           <h3 style="margin-bottom:4px;">Want Your Exact Numbers?</h3>
-          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Plug your own watts, rates, or battery size into our free interactive calculator.</p>
+          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Plug your own watts, utility rates, or battery size into our free interactive calculator.</p>
         </div>
-        <a href="/tools/ac-btu-cost.html" class="btn btn-primary">Open AC & Mini-Split BTU + Monthly Cost Calculator &rarr;</a>
+        <a href="/tools/ac-btu-cost.html" class="btn btn-primary">Open AC &amp; Mini-Split BTU + Monthly Cost Calculator &rarr;</a>
+      </div>
+
+      <div class="info-box" style="margin:24px 0;">
+        <h2 style="margin-top:0;font-size:20px;">Key Takeaways (60-Second Summary)</h2>
+        <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:10px;margin:10px 0 0;">
+          <li>A good starting rule for cooling is roughly 20 BTU per square foot of room space, adjusted up for sunny rooms, high ceilings, kitchens, or hot southern climates.</li><li>Buying an oversized AC is a common mistake: it cools the air too fast, shuts off before removing indoor humidity, and leaves your room feeling cold, clammy, and sticky.</li><li>Inverter window ACs and ductless mini-splits (18 to 24 SEER2) use 30% to 50% less electricity than old 10 EER window units and run whisper-quiet.</li>
+        </ul>
       </div>
 
       <h2>Quick 2027 Reference Table</h2>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Room Size</th><th>Recommended BTU</th><th>Window AC (SEER 13) / Mo</th><th>Mini-Split (SEER 20) / Mo</th></tr></thead>
-          <tbody><tr><td>150 to 250 sq ft</td><td>6,000 BTU</td><td>~$13 / mo</td><td>~$8 / mo</td></tr><tr><td>300 to 400 sq ft</td><td>8,000 to 9,000 BTU</td><td>~$18 / mo</td><td>~$12 / mo</td></tr><tr><td>450 to 550 sq ft</td><td>12,000 BTU (1 Ton)</td><td>~$26 / mo</td><td>~$17 / mo</td></tr></tbody>
+          <thead><tr><th>Room Size (Sq Ft)</th><th>Recommended BTU</th><th>Window / Mini-Split Size</th><th>Standard Unit Draw (11 EER)</th><th>Inverter / Mini-Split Draw (18+ SEER2)</th><th>Monthly Cost (8h/day @ $0.17/kWh)</th></tr></thead>
+          <tbody><tr><td>150 to 250 sq ft</td><td>5,000 to 6,000 BTU</td><td>0.5 Ton</td><td>~500W</td><td>~280W to 350W</td><td>$11 to $20 / mo</td></tr><tr><td>250 to 350 sq ft</td><td>8,000 BTU</td><td>0.7 Ton</td><td>~730W</td><td>~420W to 520W</td><td>$17 to $30 / mo</td></tr><tr><td>350 to 500 sq ft</td><td>10,000 to 12,000 BTU</td><td>1.0 Ton</td><td>~1,050W</td><td>~600W to 750W</td><td>$24 to $43 / mo</td></tr><tr><td>550 to 800 sq ft</td><td>15,000 to 18,000 BTU</td><td>1.5 Ton</td><td>~1,500W</td><td>~900W to 1,100W</td><td>$37 to $61 / mo</td></tr><tr><td>1,000 to 1,400 sq ft</td><td>24,000 BTU</td><td>2.0 Ton</td><td>~2,100W</td><td>~1,300W to 1,600W</td><td>$53 to $86 / mo</td></tr><tr><td>1,500 to 2,000 sq ft</td><td>30,000 to 36,000 BTU</td><td>2.5 to 3.0 Ton</td><td>~3,200W</td><td>~1,900W to 2,400W</td><td>$78 to $130 / mo</td></tr></tbody>
         </table>
       </div>
 
-      <h2>Why Oversizing Hurts Comfort</h2><p>Air conditioners cool AND dry the air. An oversized unit blasts cold air for 3 minutes and shuts off, leaving sticky humidity behind.</p><h2>Inverter Window ACs vs Mini-Splits</h2><p>Modern U-shaped inverter window units bridge the gap nicely: they are quiet, cost $350 to $450, and use 30% less power than old box ACs.</p><h2>Clean Filters Every 30 Days</h2><p>A dusty AC filter forces the blower and compressor to work 10% to 15% harder all summer.</p>
+      <h2>Why 'Bigger Is Better' Backfires With Air Conditioners</h2>
+      <p>Many homeowners buy a 12,000 BTU window AC for a 200 sq ft bedroom thinking it will cool better. In reality, an oversized unit blasts freezing air for 4 minutes, trips the thermostat, and shuts right back off. Because an AC needs steady 10-to-15-minute run cycles to pull moisture out of the air, short-cycling leaves the room feeling damp and clammy.</p><p>Short-cycling also wastes electricity because compressors draw their highest surge power every time they restart. Picking the right BTU size (or choosing a variable-speed inverter AC that smoothly dials itself down to 30% power) gives you dryer, crisper air and noticeably lower electric bills.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>1 Ton of cooling = 12,000 BTU per hour.</li><li>Add +10% BTU if the room gets heavy afternoon west-facing sun; subtract -10% if it is heavily shaded.</li><li>Add +4,000 BTU if the unit is cooling an open kitchen where ovens and stoves run.</li></ul>
 
-      <h2>Exact Formula &amp; Worked Example</h2>
+      <h2>Understanding EER, SEER2, and Real Hourly Cooling Cost</h2>
+      <p>To find out how many watts an air conditioner actually pulls, divide its BTU rating by its EER or SEER2 efficiency number. For example, a 12,000 BTU unit rated at 12 EER draws roughly 1,000W (1.0 kW) at full blast. A high-efficiency 12,000 BTU mini-split rated at 20 SEER2 averages only ~600W (0.6 kW) to deliver the exact same cooling.</p><p>Remember that ACs do not run at 100% power every minute of the day. On a mild 80F evening, the compressor may run only 40% of the time; on a 102F afternoon, it runs 85% to 95% of the time. Keeping your thermostat at 75F instead of 70F easily cuts monthly AC bills by 15% to 25%.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>Formula: Running Watts = BTU / EER (or SEER2). Hourly Cost = (Watts / 1,000) x Electric Rate.</li><li>U-shaped inverter window ACs (like Midea U) and ductless mini-splits are dramatically quieter and 30% to 45% cheaper to run than basic box window units.</li></ul>
+
+      <h2>Portable Single-Hose ACs vs. Window Units vs. Mini-Splits</h2>
+      <p>If you can install a window unit or a ductless mini-split, avoid single-hose portable floor ACs whenever possible. A single-hose portable AC sucks cooled room air across its hot condenser coil and blows it out the window, creating negative air pressure that pulls hot outdoor air right back in through cracks under your doors.</p><p>If your apartment HOA strictly bans window units, always buy a <strong>dual-hose inverter portable AC</strong> instead of a single-hose unit. Dual-hose models pull outdoor air in through one hose and exhaust heat out the second, cooling rooms almost twice as fast for far less electricity.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>Best efficiency &amp; quietest: Ductless Mini-Split (18 to 26 SEER2).</li><li>Best budget efficiency: Inverter Window AC (15+ CEER).</li><li>Only if windows are banned: Dual-Hose Inverter Portable AC (skip single-hose).</li></ul>
+
+      <h2>Easy Maintenance That Cuts Cooling Bills Immediately</h2>
+      <p>A clogged mesh filter on a window AC or mini-split chokes airflow and forces the compressor to run 15% to 20% longer for the same cooling. Rinse mesh filters in the sink every 30 days during summer.</p><p>Seal the accordion side panels on window units with foam insulation tape ($8) so hot humid air is not pouring straight around the edges of the unit, and keep blinds closed on west-facing windows between 2 PM and 6 PM.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>Rinse mini-split and window AC filters once a month in summer.</li><li>Check outdoor central AC condenser fins each spring and gently rinse away cottonwood fluff and grass clippings with a garden hose.</li></ul>
+
+      <h2>Exact Formula &amp; Real Homeowner Worked Examples</h2>
       <div class="formula-box">BTU = Room Sq Ft x 22 x Sun Factor | Avg Watts = (BTU / SEER) x 0.65 Compressor Duty Cycle</div>
-      <p><strong>Example:</strong> A 350 sq ft average room needs ~8,000 BTU. At SEER 15 running 8 hours/day, it averages ~347W and costs about $15/month at $0.18/kWh.</p>
+      
+      <div class="info-box" style="margin:18px 0;">
+        <h3 style="margin-top:0;">Scenario 1: 350 Sq Ft Sunny Bedroom (Old 8,000 BTU Box vs. Inverter Window AC)</h3>
+        <p style="margin:8px 0;color:var(--ink-muted);">A homeowner runs an 8,000 BTU bedroom AC for 9 hours a night, 30 days/month at $0.18/kWh (average 65% compressor duty cycle).</p>
+        <p style="margin:0;font-weight:600;color:var(--ink);">Old 10 EER unit (~800W x 0.65 = 520W avg): 0.52 x 9 x 30 = 140 kWh = $25.27/mo. Modern 15 CEER inverter unit (~530W x 0.65 = 345W avg): 93 kWh = $16.77/mo (saves $8.50/mo + far quieter sleep).</p>
+      </div>
+      <div class="info-box" style="margin:18px 0;">
+        <h3 style="margin-top:0;">Scenario 2: 600 Sq Ft Garage Workshop Mini-Split (12,000 BTU, 20 SEER2)</h3>
+        <p style="margin:8px 0;color:var(--ink-muted);">A homeowner installs a 12,000 BTU 20-SEER2 mini-split and cools their shop 6 hours/day, 20 days/month at $0.17/kWh.</p>
+        <p style="margin:0;font-weight:600;color:var(--ink);">Average draw = 12,000 / 20 = 600W (0.6 kW). Monthly kWh = 0.6 x 6 x 20 = 72 kWh. Monthly cooling cost = 72 x $0.17 = $12.24/month.</p>
+      </div>
 
-      <h2>Common Questions</h2>
-      <div class="faq-list"><details class="faq-item"><summary>How many BTU do I need for a 400 sq ft room?</summary><p>Most 400 sq ft rooms fit cleanly with a 9,000 BTU or 10,000 BTU unit (12,000 BTU if it gets heavy afternoon sun or includes a kitchen).</p></details><details class="faq-item"><summary>How many watts does a 12,000 BTU (1-ton) AC use?</summary><p>An older 12,000 BTU window unit draws ~1,000W to 1,200W when running, while a high-efficiency inverter mini-split often cruises at 400W to 700W.</p></details><details class="faq-item"><summary>Does setting the thermostat to 60F cool the room faster?</summary><p>No. Standard ACs blow cold air at the same speed whether set to 60F or 72F; setting it lower just wastes power.</p></details></div>
+      <h2>5 Common Mistakes That Cost Homeowners Extra Money</h2>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:10px;margin:12px 0 26px;">
+        <li>Buying a 12,000 BTU AC for a small 180 sq ft bedroom, causing short-cycling and clammy humidity.</li><li>Buying a single-hose portable AC when a dual-hose inverter or window unit would cool twice as well for less power.</li><li>Leaving the flimsy plastic side wings on a window AC unsealed with daylight showing through the gaps.</li><li>Plugging a 12,000 BTU or 15,000 BTU AC into the same 15A bedroom circuit as a gaming PC or space heater, tripping the breaker.</li><li>Never washing the reusable mesh filter on a mini-split or window unit all summer.</li>
+      </ul>
 
-      <div class="guide-cta" style="margin-top:36px;">
+      <h2>Frequently Asked Questions (2027)</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>How many BTUs do I need for a 400 sq ft room?</summary><p>A 400 sq ft room typically needs 9,000 to 10,000 BTU (or 12,000 BTU if it has high ceilings, poor insulation, or intense afternoon west-facing sun).</p></details><details class="faq-item"><summary>How much does it cost to run a 10,000 BTU AC for 8 hours?</summary><p>At $0.17/kWh, a standard 10,000 BTU window AC (~900W running, cycling ~70% of the time) costs roughly $0.85 to $1.10 per 8-hour night, or $25 to $33 per month.</p></details><details class="faq-item"><summary>What does SEER2 mean in plain English?</summary><p>SEER2 is simply 'miles per gallon' for air conditioners. Higher SEER2 means more cooling per dollar of electricity. Moving from a 10 SEER unit to a 20 SEER2 mini-split cuts electricity use roughly in half.</p></details><details class="faq-item"><summary>Why is my AC blowing cold air but the room still feels humid?</summary><p>The unit is likely oversized for the room and shutting off too quickly before it can pull moisture out of the air, or the fan is set to 'ON' instead of 'AUTO'.</p></details><details class="faq-item"><summary>Can a 12,000 BTU mini-split run on a normal 120V circuit?</summary><p>Yes, many 9,000 BTU and 12,000 BTU mini-splits come in 115V/120V models that draw under 10 to 12 amps, though 18,000 BTU+ units generally require a 240V circuit.</p></details>
+      </div>
+
+      <div class="guide-cta">
         <div>
-          <h3 style="margin-bottom:4px;">Run Your Custom Estimate Now</h3>
-          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">No sign-up, instant math, works on phone or desktop.</p>
+          <h3 style="margin-bottom:4px;">Run Your Own 2027 Estimate Now</h3>
+          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Free, instant, no sign-up required. Works right in your browser.</p>
         </div>
         <a href="/tools/ac-btu-cost.html" class="btn btn-primary">Launch Calculator &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:12px;">
+    <div class="container">
+      <h2 style="margin-bottom:18px;">Related 2027 Guides</h2>
+      <div class="grid-3">
+        <a class="card" href="/guides/home-appliance-electricity-cost-guide-2027.html"><span class="card-cat">Home Bill &amp; HVAC</span><h3>Highest-Wattage Home Appliances Driving Up Your 2027 Electric Bill</h3><p>Click any common home appliance to see its exact hourly, monthly, and yearly electricity cost.</p><span class="card-link">Read 2027 Guide &rarr;</span></a><a class="card" href="/guides/heat-pump-vs-gas-furnace-cost-guide-2027.html"><span class="card-cat">Home Bill &amp; HVAC</span><h3>Heat Pump vs Gas Furnace Cost Guide (2027): Simple Breakeven Math</h3><p>Compare your monthly winter heating bill between an electric heat pump and a natural gas furnace.</p><span class="card-link">Read 2027 Guide &rarr;</span></a><a class="card" href="/guides/watts-amps-volts-circuit-safety-guide-2027.html"><span class="card-cat">Home Bill &amp; HVAC</span><h3>Watts, Amps &amp; Volts Made Simple: Home Breaker Safety Guide (2027)</h3><p>Convert Watts to Amps and check if your devices safely fit on a 15A, 20A, 30A, or 50A breaker.</p><span class="card-link">Read 2027 Guide &rarr;</span></a>
       </div>
     </div>
   </section>

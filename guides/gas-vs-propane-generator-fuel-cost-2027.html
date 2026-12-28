@@ -57,26 +57,42 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How many gallons of gas do I need for a 3-day power outage?",
+          "name": "Is gasoline or propane cheaper to run in a generator?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A typical 5 kW portable generator running 14 to 16 hours per day needs roughly 20 to 25 gallons of fuel for 3 days."
+            "text": "Gasoline is usually 15% to 25% cheaper per hour because it contains more energy per gallon than propane. Propane wins on long-term storage and cleaner engine maintenance."
           }
         },
         {
           "@type": "Question",
-          "name": "Is propane cheaper than gasoline for a generator?",
+          "name": "How long does a 20-lb propane tank last on a generator?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Usually propane costs slightly more per hour because it holds less energy per gallon, but it never gums up carburetors and stores indefinitely."
+            "text": "A full 20-lb tank holds 4.7 gallons of liquid propane. At 50% load, it runs a 2,200W inverter for ~20 hours, a 4,000W unit for ~10 hours, and a 7,500W unit for ~5.5 hours."
           }
         },
         {
           "@type": "Question",
-          "name": "How can I cut generator fuel usage during a storm?",
+          "name": "Does natural gas cost less than gasoline for a generator?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Run the generator 2 to 3 hours in the morning and evening to cool the fridge and charge a portable battery, then shut the engine off overnight."
+            "text": "Yes. Piped natural gas typically costs 30% to 50% less per hour than gasoline and never requires hauling fuel cans, though it lowers generator max output by about 15% to 20%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much fuel should I store for a 3-day power outage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a 4,000W to 5,000W generator running 12 to 16 hours a day, plan on 15 to 20 gallons of stabilized gasoline or four full 20-lb propane tanks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I switch between gas and propane while the generator is running?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Always shut off the fuel valve, turn off the generator, wait a moment, and switch the fuel selector dial before restarting on the other fuel."
           }
         }
       ]
@@ -128,11 +144,12 @@
   <section class="hero" style="padding-bottom:24px;">
     <div class="container prose">
       <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="/">Home</a><span>/</span><a href="/guides/">2027 Guides</a><span>/</span><span>Power Stations & Generators</span>
+        <a href="/">Home</a><span>/</span><a href="/guides/">2027 Guides</a><span>/</span><span>Power Stations &amp; Generators</span>
       </nav>
       <span class="eyebrow">2027 Plain-English Guide</span>
       <h1>Gas vs Propane Backup Generator Fuel Cost Guide (2027)</h1>
       <p class="lead">Most homeowners buy a generator for the sticker price and get shocked during their first 3-day storm when it burns $100+ in fuel. Here is how to estimate fuel cleanly.</p>
+      <p style="font-size:13.5px;color:var(--ink-muted);margin-top:10px;">Updated for 2027 &middot; Written in plain everyday English &middot; 5 min read</p>
     </div>
   </section>
 
@@ -141,34 +158,81 @@
       <div class="guide-cta" style="margin-top:0;">
         <div>
           <h3 style="margin-bottom:4px;">Want Your Exact Numbers?</h3>
-          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Plug your own watts, rates, or battery size into our free interactive calculator.</p>
+          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Plug your own watts, utility rates, or battery size into our free interactive calculator.</p>
         </div>
-        <a href="/tools/generator-fuel-cost.html" class="btn btn-primary">Open Generator Fuel Cost & Runtime Calculator &rarr;</a>
+        <a href="/tools/generator-fuel-cost.html" class="btn btn-primary">Open Generator Fuel Cost &amp; Runtime Calculator &rarr;</a>
+      </div>
+
+      <div class="info-box" style="margin:24px 0;">
+        <h2 style="margin-top:0;font-size:20px;">Key Takeaways (60-Second Summary)</h2>
+        <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:10px;margin:10px 0 0;">
+          <li>At 2027 U.S. average prices (~$3.30/gal gas vs. ~$3.60/gal propane), gasoline usually costs 15% to 25% less per hour to run because gasoline packs more energy per gallon than propane.</li><li>Propane wins on shelf life and reliability: sealed propane tanks last 10+ years without going bad and never gum up a generator's carburetor.</li><li>A 20-pound BBQ propane tank holds only 4.7 gallons of liquid propane (not 5 gallons) and typically runs a 4,000W generator at 50% load for about 7 to 9 hours.</li>
+        </ul>
       </div>
 
       <h2>Quick 2027 Reference Table</h2>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Generator Size (at 50% Load)</th><th>Gasoline Burn</th><th>Propane Burn</th><th>12-Hour Outage Gas Needed</th></tr></thead>
-          <tbody><tr><td>2.5 kW Inverter</td><td>~0.35 gal/hr</td><td>~0.44 gal/hr</td><td>~4.2 gallons</td></tr><tr><td>5.0 kW Portable</td><td>~0.53 gal/hr</td><td>~0.66 gal/hr</td><td>~6.4 gallons</td></tr><tr><td>7.5 kW Home Backup</td><td>~0.71 gal/hr</td><td>~0.88 gal/hr</td><td>~8.5 gallons</td></tr></tbody>
+          <thead><tr><th>Generator Size (50% Load)</th><th>Gasoline Burn / Hr</th><th>Gas Cost / 24h ($3.30/gal)</th><th>Propane Burn / Hr</th><th>Propane Cost / 24h ($3.60/gal)</th><th>20-lb BBQ Tanks Needed / 24h</th></tr></thead>
+          <tbody><tr><td>2,200W Inverter (1.1 kW)</td><td>0.18 gal/hr</td><td>$14.26 / day</td><td>0.23 gal/hr</td><td>$19.87 / day</td><td>1.2 tanks</td></tr><tr><td>4,000W Inverter (2.0 kW)</td><td>0.35 gal/hr</td><td>$27.72 / day</td><td>0.45 gal/hr</td><td>$38.88 / day</td><td>2.3 tanks</td></tr><tr><td>7,500W Portable (3.75 kW)</td><td>0.65 gal/hr</td><td>$51.48 / day</td><td>0.85 gal/hr</td><td>$73.44 / day</td><td>4.3 tanks</td></tr><tr><td>9,500W Dual-Fuel (4.75 kW)</td><td>0.85 gal/hr</td><td>$67.32 / day</td><td>1.10 gal/hr</td><td>$95.04 / day</td><td>5.6 tanks</td></tr><tr><td>14 kW Standby (7.0 kW)</td><td>N/A (NG/LP)</td><td>N/A</td><td>1.65 gal/hr</td><td>$142.56 / day</td><td>Bulk tank only</td></tr><tr><td>22 kW Standby (11.0 kW)</td><td>N/A (NG/LP)</td><td>N/A</td><td>2.40 gal/hr</td><td>$207.36 / day</td><td>Bulk tank only</td></tr></tbody>
         </table>
       </div>
 
-      <h2>Why Dual-Fuel Generators Win in 2027</h2><p>A dual-fuel unit lets you keep 2 or 3 clean propane tanks in storage for years without worrying about stale gas, while still allowing gasoline if propane runs low.</p><h2>The Hybrid Battery Trick</h2><p>Pairing a 1,000 Wh power station with a gas generator lets you sleep in total silence at night while cutting fuel bills by 40% to 50%.</p><h2>Safe Fuel Storage Basics</h2><p>Add fuel stabilizer to stored gasoline and rotate it into your car every 6 months so it is always fresh when storm season hits.</p>
+      <h2>Why Gasoline Costs Less Per Hour Than Propane</h2>
+      <p>Many homeowners assume propane is cheaper because propane grill refills feel inexpensive. When you measure real energy content, one gallon of gasoline holds roughly 114,000 BTU of energy, while one gallon of liquid propane holds about 91,500 BTU. That 20% energy gap means your generator engine has to burn roughly 20% to 30% more gallons of propane to make the exact same amount of electricity.</p><p>On top of that, retail BBQ tank swaps (like gas station exchange cages) often fill tanks to only 15 pounds (~3.5 gallons) instead of the full 20 pounds (~4.7 gallons), pushing your effective propane price above $5.00 to $6.00 per gallon. Getting your own tank refilled at a local propane dealer or hardware store saves 30% to 45% immediately.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>1 standard 20-lb BBQ tank holds 4.7 gallons of propane when full (and only ~3.5 gallons from pre-filled swap cages).</li><li>Running a 7,500W generator at half load for a 3-day outage takes roughly 45 to 50 gallons of gasoline or 60+ gallons of propane.</li><li>Natural gas (piped to your home) is the cheapest fuel of all for standby generators, typically costing 30% to 50% less per hour than gasoline.</li></ul>
 
-      <h2>Exact Formula &amp; Worked Example</h2>
+      <h2>Why Dual-Fuel Generators Are Worth Every Penny in 2027</h2>
+      <p>Even though gasoline is cheaper per hour, gasoline has one huge weakness: standard E10 pump gas starts breaking down in 30 to 90 days. If you leave untreated gas sitting in your generator all year, it turns into sticky varnish that clogs the carburetor jets right when a hurricane hits.</p><p>A dual-fuel generator gives you the best of both worlds. You can keep two or three 20-lb propane tanks stored safely outside for years so the generator ALWAYS starts on the first pull during an unexpected outage, then switch over to fresh gasoline if the blackout lasts several days and you want lower hourly fuel bills.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>Use ethanol-free gasoline plus fuel stabilizer (like Sta-Bil) if you store gas cans for storm season, and rotate the fuel into your car every 6 months.</li><li>Never store gasoline cans inside your living space or next to a gas water heater.</li></ul>
+
+      <h2>Cold Weather Warning: Propane Tank Freezing</h2>
+      <p>There is one winter quirk every propane generator user should know. Liquid propane inside a tank has to boil into vapor before it flows into your generator. As you pull heavy wattage from a small 20-lb BBQ tank in freezing weather (below 30F / -1C), the tank chills itself down and loses pressure, causing the generator to sputter or shut off even when the tank is half full.</p><p>If you live in a cold-winter state and rely on propane for a 7,500W+ generator, use larger 40-lb or 100-lb cylinders, connect two tanks with a manifold, or plan to run gasoline during sub-freezing blizzards.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>A 20-lb propane tank works great in mild weather for generators up to 4,500W.</li><li>For 7,500W+ generators in winter, step up to 40-lb to 100-lb tanks or run gasoline.</li></ul>
+
+      <h2>How to Cut Generator Fuel Costs in Half During a Long Outage</h2>
+      <p>You do not need to run a loud gas generator 24 hours a day to save your groceries. A closed refrigerator stays safely cold for 4 hours, and a full chest freezer stays frozen for 24 to 48 hours. Running your generator in smart 3-hour blocks (morning, afternoon, and before bed) cuts daily fuel bills by 50% to 60%.</p><p>An even smarter 2027 strategy is the Hybrid Setup: run a 1,000 Wh to 2,000 Wh silent portable power station overnight for your fridge, Wi-Fi, and CPAP, then fire up your gas generator for just 90 minutes in the morning to recharge the battery bank at high efficiency and run the microwave and coffee maker.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>Always switch on Eco Mode on inverter generators so engine RPM drops automatically when load is light.</li><li>Pair a silent battery station with a small gas generator to cut total outage fuel burn by 50% to 70%.</li></ul>
+
+      <h2>Exact Formula &amp; Real Homeowner Worked Examples</h2>
       <div class="formula-box">Gallons/Hour = ((kW x Load% x 0.14) + 0.18) x Fuel Multiplier | Daily Cost = Gallons/Hour x 24 x Fuel Price</div>
-      <p><strong>Example:</strong> A 5 kW gas generator at 50% load uses roughly 0.53 gal/hr, costing about $1.86/hr or $44.52 for 24 hours at $3.50/gal.</p>
+      
+      <div class="info-box" style="margin:18px 0;">
+        <h3 style="margin-top:0;">Scenario 1: 3-Day Storm on a 4,000W Dual-Fuel Inverter (16 Hours/Day)</h3>
+        <p style="margin:8px 0;color:var(--ink-muted);">A homeowner runs a 4,000W inverter generator at 50% load for 16 hours per day across 3 days (48 total hours). Gasoline costs $3.30/gal (0.35 gal/hr) and refilled propane costs $3.60/gal (0.45 gal/hr).</p>
+        <p style="margin:0;font-weight:600;color:var(--ink);">Gasoline total: 48 hrs x 0.35 gal = 16.8 gallons x $3.30 = $55.44. Propane total: 48 hrs x 0.45 gal = 21.6 gallons (~4.6 full 20-lb tanks) x $3.60 = $77.76. Gasoline saves $22.32.</p>
+      </div>
+      <div class="info-box" style="margin:18px 0;">
+        <h3 style="margin-top:0;">Scenario 2: 24-Hour Nonstop Run on a 7,500W Generator</h3>
+        <p style="margin:8px 0;color:var(--ink-muted);">A family runs a 7,500W portable generator continuously for 24 hours at half load (0.65 gal/hr gas vs. 0.85 gal/hr propane).</p>
+        <p style="margin:0;font-weight:600;color:var(--ink);">Gasoline uses 15.6 gallons ($51.48/day). Propane uses 20.4 gallons ($73.44/day, or about 4.3 full 20-lb tanks). Switching to a 16-hour schedule with overnight battery backup drops the gas cost to $34.32/day.</p>
+      </div>
 
-      <h2>Common Questions</h2>
-      <div class="faq-list"><details class="faq-item"><summary>How many gallons of gas do I need for a 3-day power outage?</summary><p>A typical 5 kW portable generator running 14 to 16 hours per day needs roughly 20 to 25 gallons of fuel for 3 days.</p></details><details class="faq-item"><summary>Is propane cheaper than gasoline for a generator?</summary><p>Usually propane costs slightly more per hour because it holds less energy per gallon, but it never gums up carburetors and stores indefinitely.</p></details><details class="faq-item"><summary>How can I cut generator fuel usage during a storm?</summary><p>Run the generator 2 to 3 hours in the morning and evening to cool the fridge and charge a portable battery, then shut the engine off overnight.</p></details></div>
+      <h2>5 Common Mistakes That Cost Homeowners Extra Money</h2>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:10px;margin:12px 0 26px;">
+        <li>Using gas station BBQ tank swap cages ($22 for 3.5 gallons = $6.28/gal) instead of local refill stations ($15 to $17 for 4.7 gallons = ~$3.50/gal).</li><li>Running a massive 10,000W generator all night just to power one 120W fridge and a 20W Wi-Fi router, wasting 10+ gallons of gas.</li><li>Forgetting to keep extra motor oil on hand: most portable generators need an oil change every 50 to 100 hours of continuous outage use.</li><li>Buying only one 20-lb propane tank for a 7,500W generator, which empties in roughly 5 hours.</li><li>Refueling a hot gasoline generator while it is still running (always shut it off and let the muffler cool for 10 to 15 minutes first).</li>
+      </ul>
 
-      <div class="guide-cta" style="margin-top:36px;">
+      <h2>Frequently Asked Questions (2027)</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Is gasoline or propane cheaper to run in a generator?</summary><p>Gasoline is usually 15% to 25% cheaper per hour because it contains more energy per gallon than propane. Propane wins on long-term storage and cleaner engine maintenance.</p></details><details class="faq-item"><summary>How long does a 20-lb propane tank last on a generator?</summary><p>A full 20-lb tank holds 4.7 gallons of liquid propane. At 50% load, it runs a 2,200W inverter for ~20 hours, a 4,000W unit for ~10 hours, and a 7,500W unit for ~5.5 hours.</p></details><details class="faq-item"><summary>Does natural gas cost less than gasoline for a generator?</summary><p>Yes. Piped natural gas typically costs 30% to 50% less per hour than gasoline and never requires hauling fuel cans, though it lowers generator max output by about 15% to 20%.</p></details><details class="faq-item"><summary>How much fuel should I store for a 3-day power outage?</summary><p>For a 4,000W to 5,000W generator running 12 to 16 hours a day, plan on 15 to 20 gallons of stabilized gasoline or four full 20-lb propane tanks.</p></details><details class="faq-item"><summary>Can I switch between gas and propane while the generator is running?</summary><p>No. Always shut off the fuel valve, turn off the generator, wait a moment, and switch the fuel selector dial before restarting on the other fuel.</p></details>
+      </div>
+
+      <div class="guide-cta">
         <div>
-          <h3 style="margin-bottom:4px;">Run Your Custom Estimate Now</h3>
-          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">No sign-up, instant math, works on phone or desktop.</p>
+          <h3 style="margin-bottom:4px;">Run Your Own 2027 Estimate Now</h3>
+          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Free, instant, no sign-up required. Works right in your browser.</p>
         </div>
         <a href="/tools/generator-fuel-cost.html" class="btn btn-primary">Launch Calculator &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:12px;">
+    <div class="container">
+      <h2 style="margin-bottom:18px;">Related 2027 Guides</h2>
+      <div class="grid-3">
+        <a class="card" href="/guides/portable-power-station-runtime-guide-2027.html"><span class="card-cat">Power Stations &amp; Generators</span><h3>Portable Power Station Runtime Guide (2027): Real Hours Explained Simply</h3><p>See how many real hours your EcoFlow, Jackery, or Bluetti will run your fridge, CPAP, or Wi-Fi.</p><span class="card-link">Read 2027 Guide &rarr;</span></a><a class="card" href="/guides/how-to-size-a-solar-generator-2027.html"><span class="card-cat">Power Stations &amp; Generators</span><h3>How to Size a Solar Generator for Home Outages (2027 Plain Guide)</h3><p>Find the right battery Wh, inverter watts, and solar panel size for your home outage plan.</p><span class="card-link">Read 2027 Guide &rarr;</span></a><a class="card" href="/guides/backup-generator-wattage-guide-2027.html"><span class="card-cat">Power Stations &amp; Generators</span><h3>Backup Generator Wattage Guide (2027): Running vs Starting Watts</h3><p>Check off your home appliances to see the exact running and starting generator watts you need.</p><span class="card-link">Read 2027 Guide &rarr;</span></a>
       </div>
     </div>
   </section>

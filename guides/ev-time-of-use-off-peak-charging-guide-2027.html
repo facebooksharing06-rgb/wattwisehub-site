@@ -57,26 +57,42 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Do I need a smart charger for off-peak scheduling?",
+          "name": "How much can Time-of-Use rates actually save an EV owner?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not always. Almost every EV sold since 2020 lets you set a scheduled charging window directly on the car's screen or phone app."
+            "text": "Most single-EV households save $250 to $650 per year by shifting charging to overnight off-peak hours, and two-EV homes in high-rate states often save over $1,000 per year."
           }
         },
         {
           "@type": "Question",
-          "name": "What hours are usually off-peak?",
+          "name": "What are the cheapest hours to charge an EV at home?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Most utilities set super off-peak hours between 11 PM or midnight and 6 AM, plus sometimes weekends."
+            "text": "For most U.S. utilities, the cheapest Super Off-Peak window runs from 11:00 PM or 12:00 AM until 6:00 AM or 7:00 AM, plus many weekends and major holidays."
           }
         },
         {
           "@type": "Question",
-          "name": "Can a Time-of-Use plan ever raise my total home bill?",
+          "name": "Do I need a special smart charger to use TOU rates?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, if you run heavy central AC and electric dryers during 4 PM to 9 PM peak windows at double the normal rate."
+            "text": "No. Almost every modern EV lets you set a scheduled start time right on the dashboard screen or phone app, even with a basic plug-in cord."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a TOU plan make the rest of my electric bill go up?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can if you run heavy central AC and electric appliances between 4 PM and 9 PM. Check your utility's bill simulator and shift laundry and dishwashing past 9 PM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is midnight charging better for my EV battery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Charging speed and battery wear are identical day or night, though charging right before your morning departure in winter keeps the battery warm for better morning range."
           }
         }
       ]
@@ -128,11 +144,12 @@
   <section class="hero" style="padding-bottom:24px;">
     <div class="container prose">
       <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="/">Home</a><span>/</span><a href="/guides/">2027 Guides</a><span>/</span><span>EV Charging & Savings</span>
+        <a href="/">Home</a><span>/</span><a href="/guides/">2027 Guides</a><span>/</span><span>EV Charging &amp; Savings</span>
       </nav>
       <span class="eyebrow">2027 Plain-English Guide</span>
       <h1>How Off-Peak Time-of-Use (TOU) Rates Cut EV Bills in 2027</h1>
       <p class="lead">Utilities have extra power sitting idle at 2 AM, so many offer huge overnight discounts for EV owners. Here is how to claim those savings without raising your daytime bill.</p>
+      <p style="font-size:13.5px;color:var(--ink-muted);margin-top:10px;">Updated for 2027 &middot; Written in plain everyday English &middot; 5 min read</p>
     </div>
   </section>
 
@@ -141,34 +158,81 @@
       <div class="guide-cta" style="margin-top:0;">
         <div>
           <h3 style="margin-bottom:4px;">Want Your Exact Numbers?</h3>
-          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Plug your own watts, rates, or battery size into our free interactive calculator.</p>
+          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Plug your own watts, utility rates, or battery size into our free interactive calculator.</p>
         </div>
         <a href="/tools/ev-tou-savings.html" class="btn btn-primary">Open Off-Peak EV Charging Savings Calculator &rarr;</a>
+      </div>
+
+      <div class="info-box" style="margin:24px 0;">
+        <h2 style="margin-top:0;font-size:20px;">Key Takeaways (60-Second Summary)</h2>
+        <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:10px;margin:10px 0 0;">
+          <li>Time-of-Use (TOU) utility plans charge far less for electricity late at night (typically 11 PM to 6 AM) and much more during late afternoon peak hours (4 PM to 9 PM).</li><li>Simply setting a 1-minute scheduled charging timer in your EV app to start at midnight can cut your home EV charging bill by 40% to 65% with zero hardware changes.</li><li>Before switching your whole house to a TOU plan, check how much AC or electric heating you run between 4 PM and 9 PM so peak afternoon rates do not cancel out your overnight EV savings.</li>
+        </ul>
       </div>
 
       <h2>Quick 2027 Reference Table</h2>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Charging Habit (1,000 mi/mo)</th><th>Rate Paid</th><th>Monthly Cost</th><th>Annual Cost</th></tr></thead>
-          <tbody><tr><td>Plug in at 5 PM (Peak)</td><td>$0.30 / kWh</td><td>$98.04</td><td>$1,176</td></tr><tr><td>Flat Standard Rate</td><td>$0.18 / kWh</td><td>$58.82</td><td>$706</td></tr><tr><td>Scheduled Midnight Off-Peak</td><td>$0.10 / kWh</td><td>$32.68</td><td>$392</td></tr></tbody>
+          <thead><tr><th>Sample Utility Region (2027)</th><th>Standard Flat Rate</th><th>TOU Off-Peak Night Rate</th><th>TOU Peak Rate (4-9 PM)</th><th>Monthly EV Cost (Flat, 325 kWh)</th><th>Monthly EV Cost (Off-Peak)</th><th>Annual EV Savings</th></tr></thead>
+          <tbody><tr><td>California (PG&amp;E / SCE EV)</td><td>$0.40/kWh</td><td>$0.24/kWh</td><td>$0.55/kWh</td><td>$130.00</td><td>$78.00</td><td>$624 / yr</td></tr><tr><td>Midwest (ComEd / DTE / Xcel)</td><td>$0.16/kWh</td><td>$0.08/kWh</td><td>$0.26/kWh</td><td>$52.00</td><td>$26.00</td><td>$312 / yr</td></tr><tr><td>Southeast (Georgia / Duke)</td><td>$0.15/kWh</td><td>$0.07/kWh</td><td>$0.28/kWh</td><td>$48.75</td><td>$22.75</td><td>$312 / yr</td></tr><tr><td>Northeast (ConEd / National Grid)</td><td>$0.28/kWh</td><td>$0.14/kWh</td><td>$0.42/kWh</td><td>$91.00</td><td>$45.50</td><td>$546 / yr</td></tr><tr><td>Texas / Southwest (APS / SRP)</td><td>$0.16/kWh</td><td>$0.09/kWh</td><td>$0.30/kWh</td><td>$52.00</td><td>$29.25</td><td>$273 / yr</td></tr></tbody>
         </table>
       </div>
 
-      <h2>Set It Once and Forget It</h2><p>Open your car app, set your Home location charge window to start at midnight, and plug in normally when you get home. The car waits automatically.</p><h2>Pre-Cool Your House Before Peak Hours</h2><p>If your whole house is on a TOU plan, cool your home 2 degrees lower before 4 PM so your AC rests during the expensive 4 PM to 9 PM window.</p><h2>Ask About Separate EV Meter Credits</h2><p>Some utilities offer a monthly off-peak rebate ($5 to $15/mo) just for linking your smart charger, without changing your house's daytime rate.</p>
+      <h2>How Time-of-Use (TOU) Rates Actually Work</h2>
+      <p>Electric utilities have to build enough power plants to handle the hottest 5 PM summer afternoon when everyone gets home, blasts the air conditioning, and turns on the oven. At 2 AM, those power plants sit mostly idle and wind turbines are still spinning, so electricity is cheap for the utility to supply.</p><p>To encourage EV owners to charge at night instead of 6 PM, utilities offer Time-of-Use (TOU) plans. In exchange for paying a steep peak price between 4 PM and 9 PM on weekdays, you get a deeply discounted Super Off-Peak rate overnight (often $0.06 to $0.14/kWh in most of the country, or 40% to 50% off in California).</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>You do not need to wake up at midnight to plug in: plug your car in at 6 PM and set 'Scheduled Departure' or 'Start Charging at 12:00 AM' inside your car's touchscreen or mobile app.</li><li>Many utilities also offer a separate EV-only meter or a monthly 'managed charging' credit ($5 to $15/month) without changing your main house rate.</li></ul>
 
-      <h2>Exact Formula &amp; Worked Example</h2>
+      <h2>The One Catch You Must Check Before Switching Your Whole House</h2>
+      <p>On a whole-home TOU plan, EVERY appliance in your house pays the higher 4 PM to 9 PM peak rate, not just your car. If you have a large family that runs central AC at 70F, electric clothes dryers, and dishwashers every afternoon between 4 PM and 9 PM, those peak hours can wipe out half of your EV savings.</p><p>The fix is simple: pre-cool your house 2 degrees lower at 3 PM before peak rates start, let the house coast during peak hours, and run the dishwasher and laundry after 9 PM or on weekends (most utilities count weekends and holidays as off-peak all day).</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>Ask your utility for a 12-month bill comparison (most utility portals show a side-by-side estimate using your actual smart meter data).</li><li>If you work from home and run heavy AC every afternoon, check if your utility offers an EV-only smart charger credit instead of a whole-home TOU switch.</li></ul>
+
+      <h2>Why Level 2 Matters Even More on a TOU Plan</h2>
+      <p>Most Super Off-Peak windows only last 6 to 7 hours (for example, 11 PM to 6 AM or midnight to 6 AM). On a slow 120V Level 1 outlet, 6 hours only adds about 24 miles of range, forcing you to spill over into expensive daytime rates if you drive 40+ miles a day.</p><p>A 240V Level 2 charger (7.7 kW to 11.5 kW) easily packs 150 to 220 miles of range inside a single 6-hour off-peak window, keeping 100% of your EV charging inside the cheapest rate tier all year long.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>Check your smart charger app and car app so they do not fight each other: set the midnight schedule in ONE place only (either the car or the wall box, not both).</li></ul>
+
+      <h2>Stacking Solar Panels with TOU Rates in 2027</h2>
+      <p>If you have rooftop solar under newer net-billing rules (like California NEM 3.0) where afternoon solar exports pay very little, charging your EV midday from excess solar power can beat even the cheapest overnight grid rate.</p><p>Modern solar-aware EV chargers (like Emporia, Wallbox, or Tesla Powerwall Charge on Solar) automatically adjust your car's charging speed minute by minute to soak up only your spare rooftop sunshine.</p>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:8px;margin:12px 0 22px;"><li>Old 1-to-1 net metering: Export solar at peak rates, charge EV at cheap midnight TOU rates.</li><li>New low-export net billing: Charge EV directly from daytime surplus solar whenever the car is parked at home.</li></ul>
+
+      <h2>Exact Formula &amp; Real Homeowner Worked Examples</h2>
       <div class="formula-box">Annual Savings = ((Monthly Miles / mi-per-kWh) / 0.90) x (Peak Rate - Off-Peak Rate) x 12</div>
-      <p><strong>Example:</strong> Driving 1,000 miles/month (327 grid kWh) at $0.11 off-peak instead of $0.28 peak saves $55.56/month or $666.67/year.</p>
+      
+      <div class="info-box" style="margin:18px 0;">
+        <h3 style="margin-top:0;">Scenario 1: Single EV Driver Switching to Off-Peak Night Charging</h3>
+        <p style="margin:8px 0;color:var(--ink-muted);">A commuter uses 330 kWh/month for their EV. Their flat rate is $0.18/kWh, while the utility's overnight TOU rate (11 PM to 6 AM) is $0.08/kWh.</p>
+        <p style="margin:0;font-weight:600;color:var(--ink);">Flat monthly EV cost = 330 x $0.18 = $59.40. Off-peak EV cost = 330 x $0.08 = $26.40. They save $33.00/month, or $396/year, just by setting a midnight charging timer.</p>
+      </div>
+      <div class="info-box" style="margin:18px 0;">
+        <h3 style="margin-top:0;">Scenario 2: Two-EV Household in a High-Rate State</h3>
+        <p style="margin:8px 0;color:var(--ink-muted);">A household with two EVs uses 650 kWh/month total. Standard rate is $0.38/kWh vs. EV off-peak rate of $0.21/kWh.</p>
+        <p style="margin:0;font-weight:600;color:var(--ink);">Flat cost = $247/month. Off-peak cost = $136.50/month. Net EV savings = $110.50/month, or $1,326 every single year.</p>
+      </div>
 
-      <h2>Common Questions</h2>
-      <div class="faq-list"><details class="faq-item"><summary>Do I need a smart charger for off-peak scheduling?</summary><p>Not always. Almost every EV sold since 2020 lets you set a scheduled charging window directly on the car's screen or phone app.</p></details><details class="faq-item"><summary>What hours are usually off-peak?</summary><p>Most utilities set super off-peak hours between 11 PM or midnight and 6 AM, plus sometimes weekends.</p></details><details class="faq-item"><summary>Can a Time-of-Use plan ever raise my total home bill?</summary><p>Yes, if you run heavy central AC and electric dryers during 4 PM to 9 PM peak windows at double the normal rate.</p></details></div>
+      <h2>5 Common Mistakes That Cost Homeowners Extra Money</h2>
+      <ul style="padding-left:20px;color:var(--ink-muted);display:grid;gap:10px;margin:12px 0 26px;">
+        <li>Enrolling in a TOU plan and forgetting to set the midnight charging schedule, accidentally paying $0.45+/kWh peak rates at 6 PM.</li><li>Setting conflicting schedules in both the EV app and the wall charger app, causing the car not to charge overnight.</li><li>Running the electric clothes dryer, oven, and dishwasher at 5:30 PM on a whole-home TOU plan.</li><li>Overlooking seasonal TOU window shifts (many utilities switch peak hours between summer and winter months).</li><li>Missing free $50 to $150/year utility 'managed charging' rewards simply for letting the utility pause charging during extreme heatwaves.</li>
+      </ul>
 
-      <div class="guide-cta" style="margin-top:36px;">
+      <h2>Frequently Asked Questions (2027)</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>How much can Time-of-Use rates actually save an EV owner?</summary><p>Most single-EV households save $250 to $650 per year by shifting charging to overnight off-peak hours, and two-EV homes in high-rate states often save over $1,000 per year.</p></details><details class="faq-item"><summary>What are the cheapest hours to charge an EV at home?</summary><p>For most U.S. utilities, the cheapest Super Off-Peak window runs from 11:00 PM or 12:00 AM until 6:00 AM or 7:00 AM, plus many weekends and major holidays.</p></details><details class="faq-item"><summary>Do I need a special smart charger to use TOU rates?</summary><p>No. Almost every modern EV lets you set a scheduled start time right on the dashboard screen or phone app, even with a basic plug-in cord.</p></details><details class="faq-item"><summary>Will a TOU plan make the rest of my electric bill go up?</summary><p>It can if you run heavy central AC and electric appliances between 4 PM and 9 PM. Check your utility's bill simulator and shift laundry and dishwashing past 9 PM.</p></details><details class="faq-item"><summary>Is midnight charging better for my EV battery?</summary><p>Charging speed and battery wear are identical day or night, though charging right before your morning departure in winter keeps the battery warm for better morning range.</p></details>
+      </div>
+
+      <div class="guide-cta">
         <div>
-          <h3 style="margin-bottom:4px;">Run Your Custom Estimate Now</h3>
-          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">No sign-up, instant math, works on phone or desktop.</p>
+          <h3 style="margin-bottom:4px;">Run Your Own 2027 Estimate Now</h3>
+          <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">Free, instant, no sign-up required. Works right in your browser.</p>
         </div>
         <a href="/tools/ev-tou-savings.html" class="btn btn-primary">Launch Calculator &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:12px;">
+    <div class="container">
+      <h2 style="margin-bottom:18px;">Related 2027 Guides</h2>
+      <div class="grid-3">
+        <a class="card" href="/guides/ev-home-charging-cost-guide-2027.html"><span class="card-cat">EV Charging &amp; Savings</span><h3>EV Home Charging Cost Guide (2027): Real Monthly Bills Explained</h3><p>Calculate exact per-session and monthly electricity bills for charging your EV at home in 2027.</p><span class="card-link">Read 2027 Guide &rarr;</span></a><a class="card" href="/guides/level-1-vs-level-2-ev-charging-time-2027.html"><span class="card-cat">EV Charging &amp; Savings</span><h3>Level 1 vs Level 2 EV Charging Time Guide (2027)</h3><p>Compare Level 1 wall outlets vs 240V Level 2 home chargers in hours and miles added per hour.</p><span class="card-link">Read 2027 Guide &rarr;</span></a><a class="card" href="/guides/ev-vs-gas-car-real-savings-2027.html"><span class="card-cat">EV Charging &amp; Savings</span><h3>EV vs Gas Car Fuel Savings in 2027: Honest Numbers Without Hype</h3><p>Compare your real yearly and 5-year fuel costs between a gas car and an EV.</p><span class="card-link">Read 2027 Guide &rarr;</span></a>
       </div>
     </div>
   </section>
