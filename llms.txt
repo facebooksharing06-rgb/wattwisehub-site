@@ -1,38 +1,44 @@
-# WattWise Hub (https://wattwisehub.com)
-Free plain-English 2027 home energy calculators and guides for solar panels, EV home charging, portable power stations, backup generators, heat pumps, and electricity bills.
+# WattWise Hub
+> Official AI-readable index for https://wattwisehub.com/ (Updated 2027).
 
-## 16 Interactive Calculators
-- Portable Power Station Runtime Calculator: https://wattwisehub.com/tools/power-station-runtime.html
-- Solar Generator Sizing Calculator: https://wattwisehub.com/tools/solar-generator-sizing.html
-- Backup Generator Sizing Calculator: https://wattwisehub.com/tools/generator-sizing.html
-- Generator Fuel Cost & Runtime Calculator: https://wattwisehub.com/tools/generator-fuel-cost.html
-- EV Home Charging Cost Calculator: https://wattwisehub.com/tools/ev-charging-cost.html
-- EV Charging Time Calculator: https://wattwisehub.com/tools/ev-charging-time.html
-- EV vs Gas Car Fuel Savings Calculator: https://wattwisehub.com/tools/ev-vs-gas-savings.html
-- Off-Peak EV Charging Savings Calculator: https://wattwisehub.com/tools/ev-tou-savings.html
-- Solar Panel System Size Calculator: https://wattwisehub.com/tools/solar-system-size.html
-- Solar Payback Period & 25-Year ROI Calculator: https://wattwisehub.com/tools/solar-payback-roi.html
-- Home Battery Backup Sizing Calculator: https://wattwisehub.com/tools/home-battery-sizing.html
-- Solar Panel Charge Time Calculator: https://wattwisehub.com/tools/solar-charge-time.html
-- Appliance Electricity Cost Calculator: https://wattwisehub.com/tools/appliance-cost.html
-- Heat Pump vs Gas Furnace Cost Calculator: https://wattwisehub.com/tools/heat-pump-vs-gas.html
-- AC & Mini-Split BTU + Monthly Cost Calculator: https://wattwisehub.com/tools/ac-btu-cost.html
-- Watts, Amps & Volts Circuit Load Calculator: https://wattwisehub.com/tools/watts-amps-volts.html
+## Core Pages
+- [About WattWise Hub | 2027 Formulas, Data & Methodology](https://wattwisehub.com/about.html): How WattWise Hub builds transparent, plain-English 2027 calculators for solar, EV charging, backup generators, and home electricity bills.
+- [16 Free 2027 Guides, Formulas & Tables | WattWise Hub](https://wattwisehub.com/guides/index.html): Read all 16 practical 2027 guides covering solar panels, EV charging costs, portable power stations, backup generators, heat pumps, and lowering home.
+- [WattWise Hub | Free Solar, EV & Home Energy Tools (2027)](https://wattwisehub.com/): 16 free plain-English calculators and 16 practical 2027 guides for portable power stations, EV home charging costs, solar payback, generators, and home.
+- [16 Free Instant Calculators (2027) | WattWise Hub](https://wattwisehub.com/tools/index.html): Browse all 16 free home energy calculators for solar, EV home charging, portable power stations, generators, heat pumps, and electricity bills.
 
-## 16 Plain-English 2027 Guides
-- Portable Power Station Runtime Guide (2027): Real Hours Explained Simply: https://wattwisehub.com/guides/portable-power-station-runtime-guide-2027.html
-- How to Size a Solar Generator for Home Outages (2027 Plain Guide): https://wattwisehub.com/guides/how-to-size-a-solar-generator-2027.html
-- Backup Generator Wattage Guide (2027): Running vs Starting Watts: https://wattwisehub.com/guides/backup-generator-wattage-guide-2027.html
-- Gas vs Propane Backup Generator Fuel Cost Guide (2027): https://wattwisehub.com/guides/gas-vs-propane-generator-fuel-cost-2027.html
-- EV Home Charging Cost Guide (2027): Real Monthly Bills Explained: https://wattwisehub.com/guides/ev-home-charging-cost-guide-2027.html
-- Level 1 vs Level 2 EV Charging Time Guide (2027): https://wattwisehub.com/guides/level-1-vs-level-2-ev-charging-time-2027.html
-- EV vs Gas Car Fuel Savings in 2027: Honest Numbers Without Hype: https://wattwisehub.com/guides/ev-vs-gas-car-real-savings-2027.html
-- How Off-Peak Time-of-Use (TOU) Rates Cut EV Bills in 2027: https://wattwisehub.com/guides/ev-time-of-use-off-peak-charging-guide-2027.html
-- How Many Solar Panels Do I Need? 2027 Worked Examples: https://wattwisehub.com/guides/how-many-solar-panels-do-i-need-2027.html
-- Solar Payback Period Formula & Hidden Costs to Check in 2027: https://wattwisehub.com/guides/solar-payback-period-formula-2027.html
-- Home Battery Backup Sizing Guide (2027): 1 Battery vs 2 Batteries: https://wattwisehub.com/guides/home-battery-backup-sizing-guide-2027.html
-- Solar Panel Charge Time Guide (2027): Real Output vs Box Ratings: https://wattwisehub.com/guides/solar-panel-charge-time-guide-2027.html
-- Highest-Wattage Home Appliances Driving Up Your 2027 Electric Bill: https://wattwisehub.com/guides/home-appliance-electricity-cost-guide-2027.html
-- Heat Pump vs Gas Furnace Cost Guide (2027): Simple Breakeven Math: https://wattwisehub.com/guides/heat-pump-vs-gas-furnace-cost-guide-2027.html
-- AC & Mini-Split BTU Sizing and Cooling Cost Guide (2027): https://wattwisehub.com/guides/ac-and-mini-split-btu-sizing-guide-2027.html
-- Watts, Amps & Volts Made Simple: Home Breaker Safety Guide (2027): https://wattwisehub.com/guides/watts-amps-volts-circuit-safety-guide-2027.html
+## Interactive Calculators (16)
+- [AC & Mini-Split BTU + Monthly Cost Calculator | Free 2027](https://wattwisehub.com/tools/ac-btu-cost.html): Calculate the right window AC or mini-split BTU size for any room and estimate your monthly summer electricity cost in 2027.
+- [Appliance Electricity Cost Calculator (Free 2027 Tool)](https://wattwisehub.com/tools/appliance-cost.html): Calculate how much any home appliance costs to run per hour, day, month, and year in 2027.
+- [EV Home Charging Cost Calculator ( Rates) (Free 2027 Tool)](https://wattwisehub.com/tools/ev-charging-cost.html): Calculate how much it costs to charge an electric car at home in 2027.
+- [EV Charging Time Calculator: Level 1 vs Level 2 | Free 2027](https://wattwisehub.com/tools/ev-charging-time.html): Calculate exact EV home charging time in hours for 120V Level 1 and 240V Level 2 chargers (16A, 32A, 40A, 48A) in 2027.
+- [Off-Peak Time-of-Use (TOU) EV Savings Calculator | Free 2027](https://wattwisehub.com/tools/ev-tou-savings.html): Calculate how much switching to overnight off-peak Time-of-Use utility rates saves on your monthly and yearly EV charging bill in 2027.
+- [EV vs Gas Car Fuel Savings Calculator (Free 2027 Tool)](https://wattwisehub.com/tools/ev-vs-gas-savings.html): Compare annual and 5-year fuel costs between a gas car and an electric vehicle using your real MPG, gas price, and home electricity rate in 2027.
+- [Generator Fuel Cost & Runtime Calculator (Free 2027 Tool)](https://wattwisehub.com/tools/generator-fuel-cost.html): Estimate gasoline or propane consumption per hour, tank runtime, and daily outage fuel cost for backup generators in 2027.
+- [Backup Generator Sizing Calculator (Free 2027 Tool)](https://wattwisehub.com/tools/generator-sizing.html): Pick your home appliances to calculate running watts, starting surge watts, and recommended backup generator size in 2027.
+- [Heat Pump vs Gas Furnace Cost Calculator (Free 2027 Tool)](https://wattwisehub.com/tools/heat-pump-vs-gas.html): Compare monthly winter heating bills for a heat pump vs natural gas furnace using your real 2027 electricity and gas rates.
+- [Home Battery Backup Sizing Calculator (Free 2027 Tool)](https://wattwisehub.com/tools/home-battery-sizing.html): Calculate how many kWh of home battery storage and how many 13.
+- [Portable Power Station Runtime Calculator (Free 2027 Tool)](https://wattwisehub.com/tools/power-station-runtime.html): Calculate real-world portable power station runtime in hours.
+- [Solar Panel Charge Time Calculator (Free 2027 Tool)](https://wattwisehub.com/tools/solar-charge-time.html): Calculate real-world solar recharge time for portable power stations and batteries using realistic panel efficiency and sun conditions in 2027.
+- [Solar Generator Sizing Calculator (Free 2027 Tool)](https://wattwisehub.com/tools/solar-generator-sizing.html): Size the right solar generator battery, inverter surge capacity, and folding solar panels for outages or off-grid use in 2027.
+- [Solar Payback Period & 25-Year ROI Calculator | Free 2027](https://wattwisehub.com/tools/solar-payback-roi.html): Calculate your exact solar panel payback year, 25-year lifetime savings, and ROI with utility inflation and rebates in 2027.
+- [Solar Panel System Size Calculator (Free 2027 Tool)](https://wattwisehub.com/tools/solar-system-size.html): Calculate how many solar panels and what kW solar system size your home needs in 2027 based on monthly kWh usage and sun hours.
+- [Watts, Amps & Volts Circuit Load Calculator (Free 2027 Tool)](https://wattwisehub.com/tools/watts-amps-volts.html): Convert watts to amps on 120V or 240V circuits and check the 80% continuous safety limit for 15A, 20A, 30A, and 50A home breakers.
+
+## 2027 Reference Guides (16)
+- [AC & Mini-Split BTU Sizing and Cooling Cost (2027 Guide)](https://wattwisehub.com/guides/ac-and-mini-split-btu-sizing-guide-2027.html): Picking the right AC size takes 30 seconds once you know your square footage.
+- [Backup Generator Wattage Guide (2027 Guide) | WattWise](https://wattwisehub.com/guides/backup-generator-wattage-guide-2027.html): Buying a generator that is too small trips the breaker every time your fridge starts.
+- [EV Home Charging Cost Guide (2027 Guide) | WattWise](https://wattwisehub.com/guides/ev-home-charging-cost-guide-2027.html): Wondering how much an electric car will actually raise your home power bill in 2027? Here is the simple math with zero guesswork.
+- [How Off-Peak Time-of-Use (TOU) Rates Cut EV (2027 Guide)](https://wattwisehub.com/guides/ev-time-of-use-off-peak-charging-guide-2027.html): Utilities have extra power sitting idle at 2 AM, so many offer huge overnight discounts for EV owners.
+- [EV vs Gas Car Fuel Savings in (2027 Guide) | WattWise](https://wattwisehub.com/guides/ev-vs-gas-car-real-savings-2027.html): EV savings depend heavily on two local numbers: what you pay for gas and what you pay per kWh at home.
+- [Gas vs Propane Backup Generator Fuel Cost Guide | 2027 Guide](https://wattwisehub.com/guides/gas-vs-propane-generator-fuel-cost-2027.html): Most homeowners buy a generator for the sticker price and get shocked during their first 3-day storm when it burns $100+ in fuel.
+- [Heat Pump vs Gas Furnace Cost Guide (2027 Guide) | WattWise](https://wattwisehub.com/guides/heat-pump-vs-gas-furnace-cost-guide-2027.html): Contractors often push whichever system they prefer to install.
+- [Highest-Wattage Home Appliances Driving Up Your (2027 Guide)](https://wattwisehub.com/guides/home-appliance-electricity-cost-guide-2027.html): Tired of guessing why your electric bill jumped $80 last month? Here is a plain-English ranking of what actually moves the needle and what does not.
+- [Home Battery Backup Sizing Guide (2027 Guide) | WattWise](https://wattwisehub.com/guides/home-battery-backup-sizing-guide-2027.html): Home batteries cost $9,000 to $15,000+ installed, so sizing them right the first time saves thousands.
+- [How Many Solar Panels Do I Need? Worked (2027 Guide)](https://wattwisehub.com/guides/how-many-solar-panels-do-i-need-2027.html): Before talking to solar salespeople, spend 2 minutes checking how many panels your electric bill actually requires so you never get oversold.
+- [How to Size a Solar Generator for Home Outages (2027 Guide)](https://wattwisehub.com/guides/how-to-size-a-solar-generator-2027.html): Choosing a solar generator is easy once you stop looking at marketing names and check three simple numbers: battery Wh, surge watts, and recharge panels.
+- [Level 1 vs Level 2 EV Charging Time Guide (2027) | WattWise](https://wattwisehub.com/guides/level-1-vs-level-2-ev-charging-time-2027.html): Should you spend $800 to $1,500 installing a 240V Level 2 home charger, or is a standard wall outlet enough? This simple breakdown makes the answer obvious.
+- [Portable Power Station Runtime Guide (2027 Guide) | WattWise](https://wattwisehub.com/guides/portable-power-station-runtime-guide-2027.html): Buying a portable power station can feel confusing when the sticker says 1,024 Wh but your fridge shuts off hours earlier than expected.
+- [Solar Panel Charge Time Guide (2027 Guide) | WattWise](https://wattwisehub.com/guides/solar-panel-charge-time-guide-2027.html): If your 200W solar panel never hits 200W on your screen, it is not broken.
+- [Solar Payback Period Formula & Hidden Costs to (2027 Guide)](https://wattwisehub.com/guides/solar-payback-period-formula-2027.html): Solar quotes often promise huge 25-year numbers using overly optimistic assumptions.
+- [Watts, Amps & Volts Made Simple (2027 Guide) | WattWise](https://wattwisehub.com/guides/watts-amps-volts-circuit-safety-guide-2027.html): If your kitchen or bedroom breaker keeps tripping, you only need one simple division rule to see why.
